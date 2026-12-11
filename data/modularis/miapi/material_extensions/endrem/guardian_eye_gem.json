@@ -1,0 +1,17 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/guardian_eye",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],[module.gem_power])"
+      }
+    }
+  }
+}

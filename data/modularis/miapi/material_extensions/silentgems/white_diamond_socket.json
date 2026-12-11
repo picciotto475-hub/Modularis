@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/white_diamond",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.3",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

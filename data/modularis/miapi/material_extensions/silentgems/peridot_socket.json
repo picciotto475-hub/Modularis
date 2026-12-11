@@ -1,0 +1,21 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/peridot",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": "2",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

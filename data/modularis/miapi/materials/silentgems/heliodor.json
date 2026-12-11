@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_heliodor"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:heliodor"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 4,
+  "hardness": 5.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 34.0,
+  "enchantability": 10.0,
+  "toughness": 1,
+  "armor_toughness": 1.0,
+  "mining_speed": 14.0,
+  "mining_level": "silentgems:incorrect_for_heliodor_tools",
+  "items": [
+    {
+      "item": "silentgems:heliodor",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:heliodor"
+  }
+}

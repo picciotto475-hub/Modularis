@@ -1,0 +1,39 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "key": "modularis:galosphere/palladium_ingot",
+  "properties": {
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "2/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:protection": "max([old_level],1)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:protection": "max([old_level],1)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:protection": "max([old_level],1)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:protection": "max([old_level],1)"
+      }
+    }
+  }
+}

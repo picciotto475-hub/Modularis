@@ -1,64 +1,140 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "mythicupgrades" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "mythicupgrades"
+  },
   "key": "modularis:mythicupgrades/ametrine_ingot",
   "properties": {
     "head": {
       "on_attack_potion": [
-        { "potion": "minecraft:levitation", "amplifier": 2, "duration": 20, "target_self": false, "probability": 1.0 }
+        {
+          "potion": "minecraft:levitation",
+          "amplifier": 2,
+          "duration": 20,
+          "target_self": false,
+          "probability": 1.0
+        }
       ],
       "gui_stat": {
         "ametrine_levitation": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ametrine_levitation" },
-          "description": { "translate": "modularis.material.stat.ametrine_levitation.description" }
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.ametrine_levitation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ametrine_levitation.description"
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
     "helmet": {
-      "on_hit_potion": [
-        { "potion": "mythicupgrades:arcane_aura", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:arcane_aura",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
       ],
       "gui_stat": {
         "ametrine_arcane_aura": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ametrine_arcane_aura" },
-          "description": { "translate": "modularis.material.stat.ametrine_arcane_aura.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "chest": {
-      "on_hit_potion": [
-        { "potion": "mythicupgrades:arcane_aura", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:arcane_aura",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
       ],
       "gui_stat": {
         "ametrine_arcane_aura": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ametrine_arcane_aura" },
-          "description": { "translate": "modularis.material.stat.ametrine_arcane_aura.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "pants": {
-      "on_hit_potion": [
-        { "potion": "mythicupgrades:arcane_aura", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "belt": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:arcane_aura",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
       ],
       "gui_stat": {
         "ametrine_arcane_aura": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ametrine_arcane_aura" },
-          "description": { "translate": "modularis.material.stat.ametrine_arcane_aura.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "boot": {
-      "on_hit_potion": [
-        { "potion": "mythicupgrades:arcane_aura", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+    "boot_left": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:arcane_aura",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
       ],
       "gui_stat": {
         "ametrine_arcane_aura": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ametrine_arcane_aura" },
-          "description": { "translate": "modularis.material.stat.ametrine_arcane_aura.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ametrine_arcane_aura.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

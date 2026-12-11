@@ -1,0 +1,23 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "modularis:immersiveengineering/plate_gold",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "is_piglin_gold": true,
+      "attributes": [
+        {
+          "attribute": "minecraft:player.mining_efficiency",
+          "value": "[module.gem_power]*5/100",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

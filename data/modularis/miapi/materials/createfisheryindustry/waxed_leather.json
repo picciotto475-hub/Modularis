@@ -1,0 +1,44 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "createfisheryindustry"
+  },
+  "translation": {
+    "translate": "material.modularis.waxed_leather"
+  },
+  "icon": {
+    "type": "item",
+    "item": "createfisheryindustry:waxed_leather"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 1,
+  "hardness": 3,
+  "density": 1.6,
+  "flexibility": 4.5,
+  "durability": 190,
+  "armor_durability": 6,
+  "enchantability": 8,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "createfisheryindustry:waxed_leather",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "createfisheryindustry:waxed_leather"
+  }
+}

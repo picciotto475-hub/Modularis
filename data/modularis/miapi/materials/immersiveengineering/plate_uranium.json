@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_plate_uranium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:plate_uranium"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5.5,
+  "density": 4.12,
+  "flexibility": 2,
+  "durability": 224,
+  "armor_durability": 12,
+  "enchantability": 8,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:plate_uranium",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:plate_uranium"
+  }
+}

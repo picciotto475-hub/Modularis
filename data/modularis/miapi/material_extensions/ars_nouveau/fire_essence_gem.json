@@ -1,0 +1,60 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/fire_essence",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "30",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.burning_time",
+          "value": "-0.15",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ],
+      "gui_stat": {
+        "fire_essence_burn": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.fire_essence_burn"
+          },
+          "description": {
+            "translate": "modularis.material.stat.fire_essence_burn.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],1)"
+      }
+    }
+  }
+}

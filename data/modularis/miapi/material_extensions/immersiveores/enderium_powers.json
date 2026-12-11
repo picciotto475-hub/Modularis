@@ -1,0 +1,368 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveores"
+  },
+  "key": "modularis:immersiveores/enderium",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.2/1",
+          "operation": "+",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "immersiveores_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_piglin.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_enderman": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_enderman"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_enderman.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_night_vision": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_night_vision"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_night_vision.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_fire_resistance": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance.description"
+          },
+          "group": "miapi:armor"
+        }
+      },
+      "fake_item_tag": [
+        "minecraft:gaze_disguise_equipment"
+      ],
+      "passive_potion": [
+        {
+          "potion": "minecraft:night_vision",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        },
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-6/4",
+          "operation": "+",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.1/4",
+          "operation": "+",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-10/3",
+          "operation": "+",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.2/3",
+          "operation": "+",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.2/2",
+          "operation": "+",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-1",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.6000000000000001/2",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.3/2",
+          "operation": "+",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.1/2",
+          "operation": "+",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": "3/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ],
+      "can_walk_on_snow": true
+    },
+    "front_chest": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "immersiveores_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_piglin.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_fire_resistance": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance.description"
+          },
+          "group": "miapi:armor"
+        }
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
+      ]
+    },
+    "belt": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "immersiveores_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_piglin.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_saturation": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_saturation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_saturation.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_fire_resistance": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance.description"
+          },
+          "group": "miapi:armor"
+        }
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        },
+        {
+          "potion": "minecraft:saturation",
+          "amplifier": 99,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
+      ]
+    },
+    "boot_left": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "immersiveores_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_piglin.description"
+          },
+          "group": "miapi:armor"
+        },
+        "immersiveores_fire_resistance": {
+          "value": 2,
+          "min": 0,
+          "max": 2,
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_fire_resistance.description"
+          },
+          "group": "miapi:armor"
+        }
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 1,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
+      ]
+    },
+    "handheld": {
+      "module_stats": {
+        "modularis_enderium_hand": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "3.4/[collect.add.module.modularis_enderium_hand]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "blade": {
+      "damage_command": [
+        {
+          "command": [
+            "data merge entity @s {Fire:600}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "immersiveores_enderium_ignite": {
+          "value": "30",
+          "min": "30",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.immersiveores_enderium_ignite"
+          },
+          "description": {
+            "translate": "modularis.material.stat.immersiveores_enderium_ignite.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

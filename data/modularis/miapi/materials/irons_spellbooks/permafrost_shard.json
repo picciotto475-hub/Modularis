@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_permafrost_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:permafrost_shard"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 6,
+  "density": 1,
+  "flexibility": 0,
+  "durability": 350,
+  "armor_durability": 14,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:permafrost_shard",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:permafrost_shard"
+  }
+}

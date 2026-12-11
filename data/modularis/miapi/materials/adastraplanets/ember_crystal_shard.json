@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.ember_crystal_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:ember_crystal_shard"
+  },
+  "groups": [
+    "crystal",
+    "gem"
+  ],
+  "tier": 2,
+  "hardness": 5.8,
+  "density": 0.5,
+  "flexibility": 0,
+  "durability": 380,
+  "armor_durability": 12,
+  "enchantability": 11,
+  "toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "items": [
+    {
+      "item": "adastraplanets:ember_crystal_shard",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:ember_crystal_cluster",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:ember_crystal_block",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:ember_crystal_shard"
+  }
+}

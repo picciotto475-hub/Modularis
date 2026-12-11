@@ -1,0 +1,35 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.slate_cobblestone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:slate_cobblestone"
+  },
+  "groups": [
+    "stone"
+  ],
+  "tier": 2,
+  "hardness": 4.2,
+  "density": 4,
+  "flexibility": 0,
+  "durability": 118,
+  "enchantability": 5,
+  "toughness": 1,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "items": [
+    {
+      "item": "adastraplanets:slate_cobblestone",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:slate_cobblestone"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.eonyx_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:eonyx_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 8.5,
+  "density": 4.0,
+  "flexibility": 1,
+  "durability": 1650,
+  "armor_durability": 47,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 5.5,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:eonyx_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:eonyx_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:eonyx_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:eonyx_ingot"
+  }
+}

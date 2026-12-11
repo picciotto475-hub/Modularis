@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/eye_of_the_storm",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:reliquary/eye_of_the_storm_bolt at @s run summon minecraft:lightning_bolt ~ ~ ~"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "eye_of_the_storm_bolt": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.eye_of_the_storm_bolt"
+          },
+          "description": {
+            "translate": "modularis.material.stat.eye_of_the_storm_bolt.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

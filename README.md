@@ -1,38 +1,66 @@
 # Modularis
 
-A compatibility datapack for Truly Modular in Minecraft 1.21.
+Minecraft 1.21.1 --- NeoForge and Fabric
 
-**Materials created so far: 227**
+A compatibility datapack for Truly Modular
+
+**Materials created so far: 525**
 
 ---
 
 ## Currently supported mods
 
 - Ad Astra
+- Ad Astra: Planets (NEW)
+- Advanced Netherite (NEW)
 - Aether
 - Aether Treasure Reforging
 - Aethersteel
 - Aquaculture 2
 - Archaion
+- Ars Nouveau (NEW)
 - Born in Chaos
 - Caverns and Chasms
+- Create (NEW)
+- Create: Aquatic Ambitions (NEW)
+- Create Confectionery (NEW)
+- Create Deep Dark (NEW)
+- Create Enchantment Industry (NEW)
+- Create Fishery Industry (NEW)
+- Create Ironworks (NEW)
 - Deep Aether
 - Deeper and Darker
+- End Remastered (NEW)
 - Enigmatic Legacy Plus
 - Ender's Cataclysm
 - Fangs 'n' Claws
+- Galosphere (NEW)
+- Immersive Engineering (NEW)
+- Immersive Ores (NEW)
+- Iron's Jewelry (NEW)
+- Iron's Spells 'n Spellbooks (NEW)
+- Jaden's Nether Expansion (NEW)
+- Legionary (NEW)
 - Luminous Nether
 - Mowzie's Mobs
 - Myths and Legends
 - Mystical Agriculture
 - MythicUpgrades
+- Naturalist (NEW)
+- NetherEx (NEW)
 - Oreganized
 - Orevolution
 - Primal
 - Quark
+- Reliquary (NEW)
+- Silent Gems (NEW)
+- Supplementaries (NEW)
 - The Beyond
 - Tinkers' Construct
 - Twilight Forest
+- Unusual End (NEW)
+- Upgrade Aquatic (NEW)
+- VanillaBackport (NEW)
 
 ---
 
@@ -92,9 +120,6 @@ Same as above, but the datapack part has to be done **for every world**:
      right column.
 
 ### After installing
-
-The game may say the resource pack was *made for a newer version*. That's expected (the same file
-is also the datapack): confirm and it works normally.
 
 **Check:** in the Truly Modular workbench, materials from supported mods should show their proper
 name and texture. If you see `miapi.material.modularis.xxx` or missing textures, the resource pack

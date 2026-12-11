@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.frozen_core"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:frozen_core"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "reliquary:frozen_core",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:frozen_core"
+  }
+}

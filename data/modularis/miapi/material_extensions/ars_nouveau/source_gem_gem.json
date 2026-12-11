@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/source_gem",
+  "hidden_groups": [
+    "gem_armor",
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "15",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "5*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

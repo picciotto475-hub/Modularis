@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.vesperine_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:vesperine_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9.5,
+  "density": 4.0,
+  "flexibility": 1.5,
+  "durability": 1800,
+  "armor_durability": 49,
+  "enchantability": 18,
+  "toughness": 0,
+  "armor_toughness": 6,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:vesperine_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:vesperine_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:vesperine_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:vesperine_ingot"
+  }
+}

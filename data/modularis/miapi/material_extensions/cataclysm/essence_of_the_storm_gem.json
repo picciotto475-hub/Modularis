@@ -1,7 +1,12 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "cataclysm" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "cataclysm"
+  },
   "key": "modularis:cataclysm/essence_of_the_storm",
-  "hidden_groups": ["gem_melee"],
+  "hidden_groups": [
+    "gem_melee"
+  ],
   "properties": {
     "gem_melee_handheld": {
       "damage_command": [
@@ -14,14 +19,35 @@
         }
       ],
       "item_lore": [
-        { "text": { "translate": "modularis.lore.cataclysm.essence_of_the_storm" }, "color": "aqua", "position": "bottom", "priority": 0 },
-        { "text": { "translate": "modularis.lore.cataclysm.essence_of_the_storm2" }, "color": "aqua", "position": "bottom", "priority": 1 }
+        {
+          "text": {
+            "translate": "modularis.lore.cataclysm.essence_of_the_storm"
+          },
+          "color": "aqua",
+          "position": "bottom",
+          "priority": 0
+        },
+        {
+          "text": {
+            "translate": "modularis.lore.cataclysm.essence_of_the_storm2"
+          },
+          "color": "aqua",
+          "position": "bottom",
+          "priority": 1
+        }
       ],
       "gui_stat": {
         "essence_of_the_storm_lightning_chance": {
-          "value": "20", "min": 20, "max": 20,
-          "header": { "translate": "modularis.material.stat.lightning_chance" },
-          "description": { "translate": "modularis.material.stat.lightning_chance.description" }
+          "value": "20",
+          "min": 20,
+          "max": 20,
+          "header": {
+            "translate": "modularis.material.stat.lightning_chance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.lightning_chance.description"
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

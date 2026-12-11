@@ -27,7 +27,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moon_knockback.description"
-          }
+          },
+          "group": "miapi:melee_modifier"
         }
       }
     }

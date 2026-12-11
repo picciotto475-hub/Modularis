@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.shiny_crystal"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:shiny_crystal"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 2,
+  "hardness": 4.5,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 300,
+  "armor_durability": 10,
+  "enchantability": 18,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "unusualend:shiny_crystal",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:shiny_crystal"
+  }
+}

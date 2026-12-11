@@ -1,0 +1,48 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveores"
+  },
+  "translation": {
+    "translate": "material.modularis.immersiveores_enderium_stick"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveores:enderium_stick"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 5,
+  "hardness": 12.5,
+  "density": 2,
+  "flexibility": 3,
+  "durability": 5124,
+  "armor_durability": 0,
+  "enchantability": 30,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "immersiveores:enderium_stick",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    },
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.5"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveores:enderium_stick"
+  }
+}

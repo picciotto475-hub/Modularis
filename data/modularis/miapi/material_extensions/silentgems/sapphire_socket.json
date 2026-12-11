@@ -1,0 +1,21 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/sapphire",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.2",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

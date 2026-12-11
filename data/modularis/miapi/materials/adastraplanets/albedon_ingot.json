@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.albedon_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:albedon_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 11,
+  "density": 4.1,
+  "flexibility": 1,
+  "durability": 2750,
+  "armor_durability": 58,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 8,
+  "mining_speed": 11.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:albedon_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:albedon_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:albedon_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:albedon_ingot"
+  }
+}

@@ -45,7 +45,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.amethyst_bronze_arrow_damage.description"
-          }
+          },
+          "group": "miapi:projectile"
         }
       }
     },

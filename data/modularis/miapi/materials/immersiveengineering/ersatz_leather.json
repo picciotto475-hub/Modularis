@@ -1,0 +1,63 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_ersatz_leather"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:ersatz_leather"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 1,
+  "hardness": 2.8,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 140,
+  "armor_durability": 5,
+  "enchantability": 10,
+  "toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:ersatz_leather",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    },
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:ersatz_leather"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_ironworks"
+  },
+  "translation": {
+    "translate": "material.modularis.ironworks_rose_quartz"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create:polished_rose_quartz"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 6,
+  "density": 2.5,
+  "flexibility": 0,
+  "durability": 250,
+  "armor_durability": 8,
+  "enchantability": 21,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "create:polished_rose_quartz",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create:polished_rose_quartz"
+  }
+}

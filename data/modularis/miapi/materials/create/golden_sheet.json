@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "translation": {
+    "translate": "material.modularis.golden_sheet"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create:golden_sheet"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 4,
+  "density": 2.63,
+  "flexibility": 3,
+  "durability": 30,
+  "armor_durability": 6,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 0.1,
+  "mining_speed": 12,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "create:golden_sheet",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fake_item_tag": [
+        "minecraft:piglin_loved"
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "-0.15"
+      }
+    },
+    "armor": {
+      "is_piglin_gold": true,
+      "durability": {
+        "operation": "**",
+        "value": "0.10"
+      }
+    },
+    "axe": {
+      "attributes": [
+        {
+          "attribute": "generic.attack_damage",
+          "value": "-1.5",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create:golden_sheet"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/rogue_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_damage",
+          "value": "0.05*[module.gem_power]",
+          "operation": "+",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "rogue_eye_crit": {
+          "value": "5",
+          "min": "5",
+          "max": "5",
+          "header": {
+            "translate": "modularis.material.stat.rogue_eye_crit"
+          },
+          "description": {
+            "translate": "modularis.material.stat.rogue_eye_crit.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

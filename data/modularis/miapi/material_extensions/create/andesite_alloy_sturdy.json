@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "modularis:create/andesite_alloy",
+  "properties": {
+    "default": {
+      "fake_enchants": {
+        "minecraft:unbreaking": "max([old_level],1)"
+      }
+    }
+  }
+}

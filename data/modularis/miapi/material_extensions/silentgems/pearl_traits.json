@@ -1,0 +1,73 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/pearl",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1.0/1",
+          "operation": "+",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "0.75/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "2.0/4",
+          "operation": "+",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "0.75/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1.0/3",
+          "operation": "+",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "0.75/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1.0/2",
+          "operation": "+",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "0.75/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "modularis:immersiveengineering/plate_silver",
+  "properties": {
+    "handheld": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],1)"
+      }
+    }
+  }
+}

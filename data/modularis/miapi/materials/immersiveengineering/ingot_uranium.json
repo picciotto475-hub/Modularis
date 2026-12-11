@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_ingot_uranium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:ingot_uranium"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5.5,
+  "density": 5.5,
+  "flexibility": 0,
+  "durability": 280,
+  "armor_durability": 16,
+  "enchantability": 8,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:ingot_uranium",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveengineering:nugget_uranium",
+      "value": 0.11112
+    },
+    {
+      "item": "immersiveengineering:storage_uranium",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:ingot_uranium"
+  }
+}

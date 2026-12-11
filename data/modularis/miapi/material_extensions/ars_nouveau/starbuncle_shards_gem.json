@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/starbuncle_shards",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.1*[module.gem_power]",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

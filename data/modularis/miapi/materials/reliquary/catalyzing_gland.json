@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.catalyzing_gland"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:catalyzing_gland"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "reliquary:catalyzing_gland",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:catalyzing_gland"
+  }
+}

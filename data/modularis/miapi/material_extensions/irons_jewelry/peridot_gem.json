@@ -1,0 +1,56 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "key": "modularis:irons_jewelry/peridot",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:mining_speed",
+          "value": "0.2",
+          "operation": "**",
+          "target_operation": "**"
+        }
+      ]
+    },
+    "gem_melee_small": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:mining_speed",
+          "value": "0.1",
+          "operation": "**",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "gem_melee_medium": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:mining_speed",
+          "value": "0.2",
+          "operation": "**",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "gem_large": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:mining_speed",
+          "value": "0.25",
+          "operation": "**",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

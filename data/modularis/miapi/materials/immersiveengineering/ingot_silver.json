@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_ingot_silver"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:ingot_silver"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 4.2,
+  "flexibility": 1,
+  "durability": 180,
+  "armor_durability": 12,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:ingot_silver",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveengineering:nugget_silver",
+      "value": 0.11112
+    },
+    {
+      "item": "immersiveengineering:storage_silver",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:ingot_silver"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "advancednetherite"
+  },
+  "key": "modularis:advancednetherite/netherite_gold",
+  "properties": {
+    "pickaxe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_gold"
+      ],
+      "gui_stat": {
+        "advnetherite_gold_ore": {
+          "value": "30",
+          "min": "30",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_gold_ore"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_gold_ore.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "blade": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_piglin_loot",
+        "advancednetherite:drops_additional_zombified_piglin_loot"
+      ],
+      "gui_stat": {
+        "advnetherite_gold_loot": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_gold_loot"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_gold_loot.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    },
+    "hoe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_crops"
+      ],
+      "gui_stat": {
+        "advnetherite_crops": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_crops"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_crops.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "helmet": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "advnetherite_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_piglin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "front_chest": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "advnetherite_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_piglin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "belt": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "advnetherite_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_piglin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot_left": {
+      "is_piglin_gold": true,
+      "gui_stat": {
+        "advnetherite_piglin": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_piglin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_piglin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

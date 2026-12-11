@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_rose_quartz"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:rose_quartz"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 5,
+  "hardness": 9.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 34.0,
+  "enchantability": 12.0,
+  "toughness": 1,
+  "armor_toughness": 1.0,
+  "mining_speed": 14.0,
+  "mining_level": "silentgems:incorrect_for_rose_quartz_tools",
+  "items": [
+    {
+      "item": "silentgems:rose_quartz",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:rose_quartz"
+  }
+}

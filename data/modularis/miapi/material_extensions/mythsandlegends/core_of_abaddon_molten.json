@@ -37,7 +37,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.core_of_abaddon_ignite_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -73,7 +74,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.core_of_abaddon_ignite_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

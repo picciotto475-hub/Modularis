@@ -1,0 +1,28 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/heliodor",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "0.4",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": "0.2",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

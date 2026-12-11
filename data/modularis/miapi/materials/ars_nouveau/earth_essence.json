@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "translation": {
+    "translate": "material.modularis.earth_essence"
+  },
+  "icon": {
+    "type": "item",
+    "item": "ars_nouveau:earth_essence"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "ars_nouveau:earth_essence",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "ars_nouveau:earth_essence"
+  }
+}

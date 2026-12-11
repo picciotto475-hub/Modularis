@@ -17,7 +17,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.dragon_scale_arrow_damage.description"
-          }
+          },
+          "group": "miapi:projectile"
         }
       }
     },
@@ -44,7 +45,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.dragon_scale_crit_damage.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       }
     },
@@ -71,7 +73,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.dragon_scale_crit_damage.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       }
     },
@@ -98,7 +101,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.dragon_scale_crit_damage.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       }
     },
@@ -125,7 +129,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.dragon_scale_crit_damage.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       }
     }

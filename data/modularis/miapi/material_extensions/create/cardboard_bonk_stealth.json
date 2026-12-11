@@ -1,0 +1,148 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "modularis:create/cardboard",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_cardboard_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.1*min(3,[collect.add.module.modularis_cardboard_part])/[collect.add.module.modularis_cardboard_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "cardboard_stealth": {
+          "value": "10",
+          "min": "10",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.cardboard_stealth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cardboard_stealth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_cardboard_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.1*min(3,[collect.add.module.modularis_cardboard_part])/[collect.add.module.modularis_cardboard_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "cardboard_stealth": {
+          "value": "10",
+          "min": "10",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.cardboard_stealth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cardboard_stealth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_cardboard_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.1*min(3,[collect.add.module.modularis_cardboard_part])/[collect.add.module.modularis_cardboard_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "cardboard_stealth": {
+          "value": "10",
+          "min": "10",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.cardboard_stealth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cardboard_stealth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_cardboard_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.1*min(3,[collect.add.module.modularis_cardboard_part])/[collect.add.module.modularis_cardboard_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "cardboard_stealth": {
+          "value": "10",
+          "min": "10",
+          "max": "30",
+          "header": {
+            "translate": "modularis.material.stat.cardboard_stealth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cardboard_stealth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "handheld": {
+      "module_stats": {
+        "modularis_cardboard_hand": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": "2/[collect.add.module.modularis_cardboard_hand]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "cardboard_bonk": {
+          "value": "2",
+          "min": "0",
+          "max": "2",
+          "header": {
+            "translate": "modularis.material.stat.cardboard_bonk"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cardboard_bonk.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

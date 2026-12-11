@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/nebulous_heart",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:weakness 5 0",
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:slowness 5 0",
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:poison 5 0",
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:nausea 5 0",
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:wither 5 0",
+            "execute if predicate modularis:reliquary/nebulous_heart_curse run effect give @s minecraft:blindness 5 0"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "nebulous_heart_curse": {
+          "value": "6",
+          "min": "6",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.nebulous_heart_curse"
+          },
+          "description": {
+            "translate": "modularis.material.stat.nebulous_heart_curse.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

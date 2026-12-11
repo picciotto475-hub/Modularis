@@ -1,0 +1,72 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/opal",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1.0/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ],
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "2.0/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if entity @s[type=#silentgems:end_monsters] run effect give @s minecraft:weakness 3 1"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "sg_enderbane": {
+          "value": "2",
+          "min": "2",
+          "max": "2",
+          "header": {
+            "translate": "modularis.material.stat.sg_enderbane"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_enderbane.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

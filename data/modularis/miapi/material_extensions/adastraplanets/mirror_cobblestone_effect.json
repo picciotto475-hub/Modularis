@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/mirror_cobblestone",
+  "properties": {
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    }
+  }
+}

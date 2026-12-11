@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.end_blob"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:end_blob"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 2,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 64,
+  "armor_durability": 4,
+  "enchantability": 5,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "unusualend:end_blob",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:end_blob"
+  }
+}

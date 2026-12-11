@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_plate_steel"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:plate_steel"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 4,
+  "hardness": 6,
+  "density": 2.25,
+  "flexibility": 3,
+  "durability": 500,
+  "armor_durability": 16,
+  "enchantability": 10,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 7,
+  "mining_level": "immersiveengineering:incorrect_for_steel_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:plate_steel",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:plate_steel"
+  }
+}

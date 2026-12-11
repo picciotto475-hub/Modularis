@@ -1,0 +1,93 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/enderling_scrap",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_spectral_scrap_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_spectral_scrap_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_spectral_scrap_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_spectral_scrap_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.02*min(3,[collect.add.module.modularis_spectral_scrap_part])/[collect.add.module.modularis_spectral_scrap_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

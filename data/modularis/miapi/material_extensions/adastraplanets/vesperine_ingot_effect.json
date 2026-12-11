@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/vesperine_ingot",
+  "properties": {
+    "sharp": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:adastraplanets/vesperine_wither run effect give @s minecraft:wither 4 1"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "vesperine_wither": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.vesperine_wither"
+          },
+          "description": {
+            "translate": "modularis.material.stat.vesperine_wither.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

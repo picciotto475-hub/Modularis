@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/rose_crystal_shard",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "rose_crystal_regen": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.rose_crystal_regen"
+          },
+          "description": {
+            "translate": "modularis.material.stat.rose_crystal_regen.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "rose_crystal_regen": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.rose_crystal_regen"
+          },
+          "description": {
+            "translate": "modularis.material.stat.rose_crystal_regen.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "rose_crystal_regen": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.rose_crystal_regen"
+          },
+          "description": {
+            "translate": "modularis.material.stat.rose_crystal_regen.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "rose_crystal_regen": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.rose_crystal_regen"
+          },
+          "description": {
+            "translate": "modularis.material.stat.rose_crystal_regen.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

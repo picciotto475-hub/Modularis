@@ -1,0 +1,43 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/topaz",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_sg_topaz_lus": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "(0.1)/[collect.add.module.modularis_sg_topaz_lus]",
+          "operation": "+",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "-0.167"
+      },
+      "gui_stat": {
+        "sg_brittle": {
+          "value": "2",
+          "min": "2",
+          "max": "2",
+          "header": {
+            "translate": "modularis.material.stat.sg_brittle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_brittle.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

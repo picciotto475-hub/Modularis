@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tin_poison_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -37,20 +38,7 @@
           "operation": "+",
           "slot": "head"
         }
-      ],
-      "gui_stat": {
-        "tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "chest": {
       "attributes": [
@@ -60,20 +48,7 @@
           "operation": "+",
           "slot": "chest"
         }
-      ],
-      "gui_stat": {
-        "tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "pants": {
       "attributes": [
@@ -83,20 +58,7 @@
           "operation": "+",
           "slot": "legs"
         }
-      ],
-      "gui_stat": {
-        "tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "boot": {
       "attributes": [
@@ -106,20 +68,7 @@
           "operation": "+",
           "slot": "feet"
         }
-      ],
-      "gui_stat": {
-        "tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.tin_ward.description"
-          }
-        }
-      }
+      ]
     }
   }
 }

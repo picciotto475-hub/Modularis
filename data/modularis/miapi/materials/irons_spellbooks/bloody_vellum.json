@@ -1,0 +1,64 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_bloody_vellum"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:bloody_vellum"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 2,
+  "hardness": 3.2,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 170,
+  "armor_durability": 6,
+  "enchantability": 14,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:bloody_vellum",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    },
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:bloody_vellum"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "translation": {
+    "translate": "material.modularis.witch_eye"
+  },
+  "icon": {
+    "type": "item",
+    "item": "endrem:witch_eye"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "endrem:witch_eye",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "endrem:witch_eye"
+  }
+}

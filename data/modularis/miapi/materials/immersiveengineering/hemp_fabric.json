@@ -1,0 +1,36 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_hemp_fabric"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:hemp_fabric"
+  },
+  "groups": [
+    "fabric"
+  ],
+  "tier": 1,
+  "hardness": 1.5,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 180,
+  "armor_durability": 6,
+  "enchantability": 8,
+  "toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:hemp_fabric",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:hemp_fabric"
+  }
+}

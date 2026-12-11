@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.shardex_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:shardex_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 11,
+  "density": 3.0,
+  "flexibility": 2.5,
+  "durability": 2160,
+  "armor_durability": 46,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 8,
+  "mining_speed": 11.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:shardex_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:shardex_plate"
+  }
+}

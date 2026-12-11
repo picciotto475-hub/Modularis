@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/patchwork_cobblestone",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_patchwork_stone": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "value": "0.5/[collect.add.module.modularis_patchwork_stone]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

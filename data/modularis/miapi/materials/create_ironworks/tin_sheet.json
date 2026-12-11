@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_ironworks"
+  },
+  "translation": {
+    "translate": "material.modularis.ironworks_tin_sheet"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_ironworks:tin_sheet"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 3.5,
+  "density": 2.63,
+  "flexibility": 3.5,
+  "durability": 200,
+  "armor_durability": 10,
+  "enchantability": 12,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4.5,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "items": [
+    {
+      "item": "create_ironworks:tin_sheet",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_ironworks:tin_sheet"
+  }
+}

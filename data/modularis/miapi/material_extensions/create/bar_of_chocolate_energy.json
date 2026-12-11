@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "modularis:create/bar_of_chocolate",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:speed",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "chocolate_energy": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.chocolate_energy"
+          },
+          "description": {
+            "translate": "modularis.material.stat.chocolate_energy.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:speed",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "chocolate_energy": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.chocolate_energy"
+          },
+          "description": {
+            "translate": "modularis.material.stat.chocolate_energy.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:speed",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "chocolate_energy": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.chocolate_energy"
+          },
+          "description": {
+            "translate": "modularis.material.stat.chocolate_energy.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:speed",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "chocolate_energy": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.chocolate_energy"
+          },
+          "description": {
+            "translate": "modularis.material.stat.chocolate_energy.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/eonyx_plate",
+  "properties": {
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "0.25"
+      },
+      "gui_stat": {
+        "eonyx_durability": {
+          "value": "25",
+          "min": "25",
+          "max": "25",
+          "header": {
+            "translate": "modularis.material.stat.eonyx_durability"
+          },
+          "description": {
+            "translate": "modularis.material.stat.eonyx_durability.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

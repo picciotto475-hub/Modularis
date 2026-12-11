@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_pearl"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:pearl"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 4,
+  "hardness": 5.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 44.0,
+  "enchantability": 12.0,
+  "toughness": 1,
+  "armor_toughness": 3.0,
+  "mining_speed": 8.0,
+  "mining_level": "silentgems:incorrect_for_pearl_tools",
+  "items": [
+    {
+      "item": "silentgems:pearl",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:pearl"
+  }
+}

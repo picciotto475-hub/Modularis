@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "modularis:create/copper_sheet",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": "[module.gem_power] * 0.1 + 0.20",
+          "operation": "+",
+          "target_operation": "+"
+        }
+      ]
+    }
+  }
+}

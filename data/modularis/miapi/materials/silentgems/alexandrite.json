@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_alexandrite"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:alexandrite"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 4,
+  "hardness": 6.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 29.0,
+  "enchantability": 15.0,
+  "toughness": 1,
+  "armor_toughness": 1.25,
+  "mining_speed": 9.0,
+  "mining_level": "silentgems:incorrect_for_alexandrite_tools",
+  "items": [
+    {
+      "item": "silentgems:alexandrite",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:alexandrite"
+  }
+}

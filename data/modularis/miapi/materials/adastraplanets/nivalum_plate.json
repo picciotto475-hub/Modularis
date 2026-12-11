@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.nivalum_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:nivalum_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9,
+  "density": 3.15,
+  "flexibility": 3,
+  "durability": 1480,
+  "armor_durability": 40,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 6,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:nivalum_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:nivalum_plate"
+  }
+}

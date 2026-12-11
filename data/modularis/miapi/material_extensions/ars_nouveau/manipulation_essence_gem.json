@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/manipulation_essence",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "30",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": "1",
+          "operation": "+"
+        }
+      ],
+      "gui_stat": {
+        "manipulation_block_reach": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.manipulation_block_reach"
+          },
+          "description": {
+            "translate": "modularis.material.stat.manipulation_block_reach.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "0.25*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "manipulation_attack_reach": {
+          "value": "0.25",
+          "min": "0.25",
+          "max": "0.25",
+          "header": {
+            "translate": "modularis.material.stat.manipulation_attack_reach"
+          },
+          "description": {
+            "translate": "modularis.material.stat.manipulation_attack_reach.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

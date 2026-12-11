@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_deep_dark"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "create_deep_dark"
+      ]
+    }
+  ],
+  "type": "miapi:material_smithing",
+  "template": {
+    "item": "create_deep_dark:echo_upgrade_smithing_template"
+  },
+  "addition": {
+    "item": "create_deep_dark:echo_ingot"
+  },
+  "base": "miapi:metal/netherite",
+  "result": "modularis:create_deep_dark/echo"
+}

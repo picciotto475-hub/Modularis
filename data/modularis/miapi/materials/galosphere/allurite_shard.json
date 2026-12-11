@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "translation": {
+    "translate": "material.modularis.galosphere_allurite_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "galosphere:allurite_shard"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 220,
+  "armor_durability": 8,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "galosphere:allurite_shard",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "galosphere:allurite_shard"
+  }
+}

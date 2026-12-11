@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "legionary"
+  },
+  "key": "modularis:legionary/forgotten_bone",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_forgotten_bone": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": "1/[collect.add.module.modularis_forgotten_bone]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

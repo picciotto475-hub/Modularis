@@ -1,0 +1,40 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/exotic_eye",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.25*[module.gem_power]",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "2*[module.gem_power]",
+          "operation": "+"
+        }
+      ],
+      "gui_stat": {
+        "exotic_eye_atlantis": {
+          "value": "25",
+          "min": "25",
+          "max": "25",
+          "header": {
+            "translate": "modularis.material.stat.exotic_eye_atlantis"
+          },
+          "description": {
+            "translate": "modularis.material.stat.exotic_eye_atlantis.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.helionite_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:helionite_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 8,
+  "density": 2.85,
+  "flexibility": 3,
+  "durability": 1160,
+  "armor_durability": 36,
+  "enchantability": 17,
+  "toughness": 0,
+  "armor_toughness": 5.0,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:helionite_plate",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:helionite_plate"
+  }
+}

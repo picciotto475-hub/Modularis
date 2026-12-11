@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/falseweave",
+  "properties": {
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],1)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],1)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],1)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],1)"
+      }
+    }
+  }
+}

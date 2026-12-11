@@ -1,0 +1,13 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "vanillabackport"
+  },
+  "key": "miapi:metal/copper",
+  "items": [
+    {
+      "item": "minecraft:copper_nugget",
+      "value": 0.11112
+    }
+  ]
+}

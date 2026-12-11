@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.void_tear"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:void_tear"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 5,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 500,
+  "armor_durability": 12,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 7,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "reliquary:void_tear",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:void_tear"
+  }
+}

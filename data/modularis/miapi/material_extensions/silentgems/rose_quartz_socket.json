@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/rose_quartz",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "sg_rose_quartz_socket": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.sg_rose_quartz_socket"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_rose_quartz_socket.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

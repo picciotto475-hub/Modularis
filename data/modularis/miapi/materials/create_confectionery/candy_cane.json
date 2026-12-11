@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "translation": {
+    "translate": "material.modularis.candy_cane"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_confectionery:candy_cane"
+  },
+  "groups": [
+    "stone"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 2.5,
+  "flexibility": 1,
+  "durability": 116,
+  "armor_durability": 6,
+  "enchantability": 2,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "create_confectionery:candy_cane",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_confectionery:candy_cane"
+  }
+}

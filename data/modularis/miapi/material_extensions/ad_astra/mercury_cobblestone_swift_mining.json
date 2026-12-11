@@ -28,7 +28,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.mercury_mining.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     }

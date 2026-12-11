@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/black_diamond",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "sg_cure_wither": {
+          "value": "25",
+          "min": "25",
+          "max": "25",
+          "header": {
+            "translate": "modularis.material.stat.sg_cure_wither"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_cure_wither.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

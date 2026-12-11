@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_plate_electrum"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:plate_electrum"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 4.2,
+  "density": 3.0,
+  "flexibility": 3,
+  "durability": 120,
+  "armor_durability": 8,
+  "enchantability": 24,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:plate_electrum",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:plate_electrum"
+  }
+}

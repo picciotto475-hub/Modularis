@@ -45,7 +45,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.refined_tenebrite_umbral_grasp.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

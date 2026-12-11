@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "translation": {
+    "translate": "material.modularis.netherite_plating"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherexp:netherite_plating"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 4,
+  "hardness": 6,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 1200,
+  "armor_durability": 26,
+  "enchantability": 15,
+  "toughness": 2,
+  "armor_toughness": 0,
+  "mining_speed": 8,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "netherexp:netherite_plating",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherexp:netherite_plating"
+  }
+}

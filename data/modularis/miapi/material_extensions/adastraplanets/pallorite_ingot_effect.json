@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/pallorite_ingot",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_pallorite_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.03*min(3,[collect.add.module.modularis_pallorite_part])/[collect.add.module.modularis_pallorite_part]",
+          "operation": "*",
+          "slot": "head",
+          "target_operation": "*"
+        }
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_pallorite_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.03*min(3,[collect.add.module.modularis_pallorite_part])/[collect.add.module.modularis_pallorite_part]",
+          "operation": "*",
+          "slot": "chest",
+          "target_operation": "*"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_pallorite_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.03*min(3,[collect.add.module.modularis_pallorite_part])/[collect.add.module.modularis_pallorite_part]",
+          "operation": "*",
+          "slot": "legs",
+          "target_operation": "*"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_pallorite_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.03*min(3,[collect.add.module.modularis_pallorite_part])/[collect.add.module.modularis_pallorite_part]",
+          "operation": "*",
+          "slot": "feet",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

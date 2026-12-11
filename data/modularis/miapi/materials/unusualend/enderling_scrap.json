@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.enderling_scrap"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:enderling_scrap"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5,
+  "density": 2.5,
+  "flexibility": 1,
+  "durability": 300,
+  "armor_durability": 18,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "unusualend:enderling_scrap",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:enderling_scrap"
+  }
+}

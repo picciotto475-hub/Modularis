@@ -1,0 +1,21 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/pearl",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1.0",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

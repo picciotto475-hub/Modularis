@@ -1,0 +1,40 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "upgrade_aquatic"
+  },
+  "translation": {
+    "translate": "material.modularis.thrasher_tooth"
+  },
+  "icon": {
+    "type": "item",
+    "item": "upgrade_aquatic:thrasher_tooth"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 6,
+  "density": 4,
+  "flexibility": 2,
+  "durability": 250,
+  "armor_durability": 12,
+  "enchantability": 10,
+  "toughness": 1,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "upgrade_aquatic:thrasher_tooth",
+      "value": 1.0
+    },
+    {
+      "item": "upgrade_aquatic:tooth_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "upgrade_aquatic:thrasher_tooth"
+  }
+}

@@ -30,7 +30,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.cursed_core_wither_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -62,18 +63,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.cursed_core_wither_retaliation_chance.description"
-          }
-        },
-        "cursed_core_max_health_bonus": {
-          "value": "[module.gem_power]*4",
-          "min": 4,
-          "max": 20,
-          "header": {
-            "translate": "modularis.material.stat.cursed_core_max_health_bonus"
           },
-          "description": {
-            "translate": "modularis.material.stat.cursed_core_max_health_bonus.description"
-          }
+          "group": "miapi:on_hit"
         }
       }
     }

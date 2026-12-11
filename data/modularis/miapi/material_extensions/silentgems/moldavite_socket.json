@@ -1,0 +1,23 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/moldavite",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_damage",
+          "value": "0.15",
+          "operation": "+",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

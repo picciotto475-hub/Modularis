@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/spectral_cloth",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_spectral_cloth_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_spectral_cloth_part])/[collect.add.module.modularis_spectral_cloth_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_spectral_cloth_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_spectral_cloth_part])/[collect.add.module.modularis_spectral_cloth_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_spectral_cloth_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_spectral_cloth_part])/[collect.add.module.modularis_spectral_cloth_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_spectral_cloth_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_spectral_cloth_part])/[collect.add.module.modularis_spectral_cloth_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

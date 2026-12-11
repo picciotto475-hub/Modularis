@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.tide_crystal_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:tide_crystal_shard"
+  },
+  "groups": [
+    "crystal",
+    "gem"
+  ],
+  "tier": 3,
+  "hardness": 6.4,
+  "density": 0.5,
+  "flexibility": 0,
+  "durability": 500,
+  "armor_durability": 15,
+  "enchantability": 13,
+  "toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "adastraplanets:tide_crystal_shard",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:tide_crystal_cluster",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:tide_crystal_block",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:tide_crystal_shard"
+  }
+}

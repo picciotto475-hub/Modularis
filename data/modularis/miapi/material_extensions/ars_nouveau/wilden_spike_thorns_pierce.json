@@ -1,0 +1,39 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/wilden_spike",
+  "properties": {
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "arrow_head": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.projectile_piercing",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

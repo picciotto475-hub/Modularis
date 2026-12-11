@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_aquatic_ambitions"
+  },
+  "translation": {
+    "translate": "material.modularis.prismarine_alloy_rod"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_aquatic_ambitions:prismarine_alloy_rod"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 2,
+  "hardness": 3,
+  "density": 3,
+  "flexibility": 3,
+  "durability": 300,
+  "armor_durability": 0,
+  "enchantability": 15,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "create_aquatic_ambitions:prismarine_alloy_rod",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.15"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_aquatic_ambitions:prismarine_alloy_rod"
+  }
+}

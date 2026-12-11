@@ -1,0 +1,21 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/tanzanite",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:player.sneaking_speed",
+          "value": "0.4",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

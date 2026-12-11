@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/mirrorweave",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:invisibility",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "mirrorweave_illusion": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.mirrorweave_illusion"
+          },
+          "description": {
+            "translate": "modularis.material.stat.mirrorweave_illusion.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:invisibility",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "mirrorweave_illusion": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.mirrorweave_illusion"
+          },
+          "description": {
+            "translate": "modularis.material.stat.mirrorweave_illusion.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:invisibility",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "mirrorweave_illusion": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.mirrorweave_illusion"
+          },
+          "description": {
+            "translate": "modularis.material.stat.mirrorweave_illusion.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:invisibility",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 1.0
+        }
+      ],
+      "gui_stat": {
+        "mirrorweave_illusion": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.mirrorweave_illusion"
+          },
+          "description": {
+            "translate": "modularis.material.stat.mirrorweave_illusion.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

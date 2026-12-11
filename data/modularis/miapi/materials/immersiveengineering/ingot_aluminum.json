@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_ingot_aluminum"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:ingot_aluminum"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 3.8,
+  "density": 2.0,
+  "flexibility": 2,
+  "durability": 230,
+  "armor_durability": 11,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:ingot_aluminum",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveengineering:nugget_aluminum",
+      "value": 0.11112
+    },
+    {
+      "item": "immersiveengineering:storage_aluminum",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:ingot_aluminum"
+  }
+}

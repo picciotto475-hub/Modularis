@@ -1,65 +1,147 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "mythicupgrades" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "mythicupgrades"
+  },
   "key": "modularis:mythicupgrades/citrine_ingot",
   "properties": {
     "head": {
       "on_attack_potion": [
-        { "potion": "mythicupgrades:charged", "amplifier": 0, "duration": 60, "target_self": false, "probability": 1.0 },
-        { "potion": "mythicupgrades:freeze", "amplifier": 0, "duration": 5, "target_self": false, "probability": 1.0 }
+        {
+          "potion": "mythicupgrades:charged",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": false,
+          "probability": 1.0
+        },
+        {
+          "potion": "mythicupgrades:freeze",
+          "amplifier": 0,
+          "duration": 5,
+          "target_self": false,
+          "probability": 1.0
+        }
       ],
       "gui_stat": {
         "citrine_charged": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.citrine_charged" },
-          "description": { "translate": "modularis.material.stat.citrine_charged.description" }
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.citrine_charged"
+          },
+          "description": {
+            "translate": "modularis.material.stat.citrine_charged.description"
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
     "helmet": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:static_field", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:static_field",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
       ],
       "gui_stat": {
         "citrine_static_field": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.citrine_static_field" },
-          "description": { "translate": "modularis.material.stat.citrine_static_field.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.citrine_static_field"
+          },
+          "description": {
+            "translate": "modularis.material.stat.citrine_static_field.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "chest": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:static_field", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:static_field",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
       ],
       "gui_stat": {
         "citrine_static_field": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.citrine_static_field" },
-          "description": { "translate": "modularis.material.stat.citrine_static_field.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.citrine_static_field"
+          },
+          "description": {
+            "translate": "modularis.material.stat.citrine_static_field.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "pants": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:static_field", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "belt": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:static_field",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
       ],
       "gui_stat": {
         "citrine_static_field": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.citrine_static_field" },
-          "description": { "translate": "modularis.material.stat.citrine_static_field.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.citrine_static_field"
+          },
+          "description": {
+            "translate": "modularis.material.stat.citrine_static_field.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "boot": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:static_field", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+    "boot_left": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:static_field",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
       ],
       "gui_stat": {
         "citrine_static_field": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.citrine_static_field" },
-          "description": { "translate": "modularis.material.stat.citrine_static_field.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.citrine_static_field"
+          },
+          "description": {
+            "translate": "modularis.material.stat.citrine_static_field.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

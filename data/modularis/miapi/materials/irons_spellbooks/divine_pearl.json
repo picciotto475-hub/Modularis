@@ -1,0 +1,38 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_divine_pearl"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:divine_pearl"
+  },
+  "groups": [
+    "crystal",
+    "gem"
+  ],
+  "tier": 2,
+  "hardness": 5,
+  "density": 1,
+  "flexibility": 0,
+  "durability": 300,
+  "armor_durability": 12,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:divine_pearl",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:divine_pearl"
+  }
+}

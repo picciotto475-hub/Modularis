@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_icy_fang"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:icy_fang"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 5.5,
+  "density": 4,
+  "flexibility": 3,
+  "durability": 220,
+  "armor_durability": 10,
+  "enchantability": 8,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "items": [
+    {
+      "item": "irons_spellbooks:icy_fang",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:icy_fang"
+  }
+}

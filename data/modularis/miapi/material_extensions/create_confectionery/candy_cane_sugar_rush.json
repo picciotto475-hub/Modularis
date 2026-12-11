@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "key": "modularis:create_confectionery/candy_cane",
+  "properties": {
+    "handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:create_confectionery/candy_cane_rush run effect give @s minecraft:haste 5 1"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "ATTACKER"
+        }
+      ],
+      "gui_stat": {
+        "candy_cane_rush": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.candy_cane_rush"
+          },
+          "description": {
+            "translate": "modularis.material.stat.candy_cane_rush.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

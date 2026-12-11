@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "translation": {
+    "translate": "material.modularis.galosphere_lumiere_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "galosphere:lumiere_shard"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 200,
+  "armor_durability": 8,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "galosphere:lumiere_shard",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "emissive": {
+        "sky": 10,
+        "block": 10
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "galosphere:lumiere_shard"
+  }
+}

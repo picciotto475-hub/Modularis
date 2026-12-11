@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/aquamarine",
+  "properties": {
+    "tool": {
+      "fake_enchants": {
+        "minecraft:fortune": "max([old_level],1)"
+      }
+    }
+  }
+}

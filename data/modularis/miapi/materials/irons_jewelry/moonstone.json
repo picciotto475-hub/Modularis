@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_jewelry_moonstone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_jewelry:moonstone"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "irons_jewelry:moonstone",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_jewelry:moonstone"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "translation": {
+    "translate": "material.modularis.wilden_horn"
+  },
+  "icon": {
+    "type": "item",
+    "item": "ars_nouveau:wilden_horn"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 5,
+  "density": 4.5,
+  "flexibility": 3,
+  "durability": 210,
+  "armor_durability": 9,
+  "enchantability": 12,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "ars_nouveau:wilden_horn",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "ars_nouveau:wilden_horn"
+  }
+}

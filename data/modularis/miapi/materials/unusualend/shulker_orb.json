@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.shulker_orb"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:shulker_orb"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "unusualend:shulker_orb",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:shulker_orb"
+  }
+}

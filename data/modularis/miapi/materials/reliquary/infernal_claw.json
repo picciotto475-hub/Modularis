@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.infernal_claw"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:infernal_claw"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 3,
+  "hardness": 6,
+  "density": 4,
+  "flexibility": 3,
+  "durability": 450,
+  "armor_durability": 14,
+  "enchantability": 10,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "reliquary:infernal_claw",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:infernal_claw"
+  }
+}

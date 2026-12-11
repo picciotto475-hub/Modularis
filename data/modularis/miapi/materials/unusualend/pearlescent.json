@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.pearlescent"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:pearlescent_ingot"
+  },
+  "groups": [
+    "smithing"
+  ],
+  "tier": 4,
+  "hardness": 6,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 1009,
+  "armor_durability": 22,
+  "enchantability": 16,
+  "toughness": 2,
+  "armor_toughness": 0,
+  "mining_speed": 8,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "unusualend:pearlescent_ingot",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:pearlescent_ingot"
+  }
+}

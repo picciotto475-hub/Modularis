@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_energized_core"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:energized_core"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "irons_spellbooks:energized_core",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:energized_core"
+  }
+}

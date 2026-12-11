@@ -8,19 +8,6 @@
     "default": {
       "fake_enchants": {
         "minecraft:fortune": "[old_level]+1"
-      },
-      "gui_stat": {
-        "cassiterite_fortune": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.cassiterite_fortune"
-          },
-          "description": {
-            "translate": "modularis.material.stat.cassiterite_fortune.description"
-          }
-        }
       }
     },
     "blade": {
@@ -43,7 +30,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.cassiterite_poison_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -61,20 +49,7 @@
           "operation": "+",
           "slot": "head"
         }
-      ],
-      "gui_stat": {
-        "cassiterite_tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "chest": {
       "attributes": [
@@ -90,20 +65,7 @@
           "operation": "+",
           "slot": "chest"
         }
-      ],
-      "gui_stat": {
-        "cassiterite_tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "pants": {
       "attributes": [
@@ -119,20 +81,7 @@
           "operation": "+",
           "slot": "legs"
         }
-      ],
-      "gui_stat": {
-        "cassiterite_tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward.description"
-          }
-        }
-      }
+      ]
     },
     "boot": {
       "attributes": [
@@ -148,20 +97,7 @@
           "operation": "+",
           "slot": "feet"
         }
-      ],
-      "gui_stat": {
-        "cassiterite_tin_ward": {
-          "value": 1,
-          "min": 1,
-          "max": 1,
-          "header": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward"
-          },
-          "description": {
-            "translate": "modularis.material.stat.cassiterite_tin_ward.description"
-          }
-        }
-      }
+      ]
     }
   }
 }

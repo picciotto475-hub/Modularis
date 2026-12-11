@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "key": "modularis:netherexp/black_icicle",
+  "properties": {
+    "arrow_head": {
+      "damage_command": [
+        {
+          "command": [
+            "data merge entity @s {TicksFrozen:200}"
+          ],
+          "onRangedAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "black_icicle_frostbite": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.black_icicle_frostbite"
+          },
+          "description": {
+            "translate": "modularis.material.stat.black_icicle_frostbite.description"
+          },
+          "group": "miapi:projectile"
+        }
+      }
+    }
+  }
+}

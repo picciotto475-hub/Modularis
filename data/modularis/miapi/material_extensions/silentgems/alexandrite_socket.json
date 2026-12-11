@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/alexandrite",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:invisibility",
+          "amplifier": 0,
+          "duration": 100,
+          "target_self": true,
+          "probability": 0.5
+        }
+      ],
+      "gui_stat": {
+        "sg_cloaking": {
+          "value": "50",
+          "min": "50",
+          "max": "50",
+          "header": {
+            "translate": "modularis.material.stat.sg_cloaking"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_cloaking.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

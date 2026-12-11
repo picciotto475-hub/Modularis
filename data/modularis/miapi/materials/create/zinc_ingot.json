@@ -1,0 +1,41 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "translation": {
+    "translate": "material.modularis.zinc_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create:zinc_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 3.5,
+  "density": 3.6,
+  "flexibility": 1.5,
+  "durability": 180,
+  "armor_durability": 10,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "items": [
+    {
+      "item": "create:zinc_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "create:zinc_nugget",
+      "value": 0.11112
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create:zinc_ingot"
+  }
+}

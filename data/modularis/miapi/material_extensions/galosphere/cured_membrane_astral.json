@@ -1,0 +1,83 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "key": "modularis:galosphere/cured_membrane",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_cured_membrane": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_cured_membrane])/[collect.add.module.modularis_cured_membrane]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_cured_membrane": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_cured_membrane])/[collect.add.module.modularis_cured_membrane]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_cured_membrane": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_cured_membrane])/[collect.add.module.modularis_cured_membrane]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_cured_membrane": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "value": "0.05*min(3,[collect.add.module.modularis_cured_membrane])/[collect.add.module.modularis_cured_membrane]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  }
+}

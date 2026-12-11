@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.withered_rib"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:withered_rib"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 4,
+  "hardness": 7,
+  "density": 5,
+  "flexibility": 3.5,
+  "durability": 900,
+  "armor_durability": 20,
+  "enchantability": 10,
+  "toughness": 1.5,
+  "armor_toughness": 0,
+  "mining_speed": 6,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "reliquary:withered_rib",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:withered_rib"
+  }
+}

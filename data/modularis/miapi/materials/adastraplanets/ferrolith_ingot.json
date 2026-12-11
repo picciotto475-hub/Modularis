@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.ferrolith_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:ferrolith_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9.5,
+  "density": 4.8,
+  "flexibility": 0.5,
+  "durability": 1950,
+  "armor_durability": 51,
+  "enchantability": 12,
+  "toughness": 2,
+  "armor_toughness": 6.5,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:ferrolith_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:ferrolith_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:ferrolith_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:ferrolith_ingot"
+  }
+}

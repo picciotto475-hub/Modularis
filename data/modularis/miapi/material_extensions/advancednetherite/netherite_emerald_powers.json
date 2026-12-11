@@ -1,0 +1,105 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "advancednetherite"
+  },
+  "key": "modularis:advancednetherite/netherite_emerald",
+  "properties": {
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-1/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-1/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "pickaxe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_emerald"
+      ],
+      "gui_stat": {
+        "advnetherite_emerald_ore": {
+          "value": "40",
+          "min": "40",
+          "max": "40",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_emerald_ore"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_emerald_ore.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "blade": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_enderman_loot"
+      ],
+      "gui_stat": {
+        "advnetherite_emerald_loot": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_emerald_loot"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_emerald_loot.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    },
+    "hoe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_crops"
+      ],
+      "gui_stat": {
+        "advnetherite_crops": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_crops"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_crops.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:gaze_disguise_equipment"
+      ],
+      "gui_stat": {
+        "advnetherite_enderman": {
+          "value": "1",
+          "min": "0",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_enderman"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_enderman.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

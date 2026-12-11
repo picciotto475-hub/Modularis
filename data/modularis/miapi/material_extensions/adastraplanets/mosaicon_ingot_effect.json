@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/mosaicon_ingot",
+  "properties": {
+    "handheld": {
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],2)"
+      }
+    }
+  }
+}

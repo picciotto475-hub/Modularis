@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "legionary"
+  },
+  "translation": {
+    "translate": "material.modularis.thermal_stone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "legionary:thermal_stone"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "legionary:thermal_stone",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "legionary:thermal_stone"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.mantle_cobblestone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:mantle_cobblestone"
+  },
+  "groups": [
+    "stone"
+  ],
+  "tier": 2,
+  "hardness": 4.2,
+  "density": 4.5,
+  "flexibility": 0,
+  "durability": 122,
+  "enchantability": 4,
+  "toughness": 1.2,
+  "armor_toughness": 1.0,
+  "mining_speed": 3.8,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "items": [
+    {
+      "item": "adastraplanets:mantle_cobblestone",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:mantle_cobblestone"
+  }
+}

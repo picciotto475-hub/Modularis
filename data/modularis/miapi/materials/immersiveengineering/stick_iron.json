@@ -1,0 +1,43 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_stick_iron"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:stick_iron"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 3,
+  "hardness": 4,
+  "density": 3.8,
+  "flexibility": 2,
+  "durability": 700,
+  "enchantability": 14,
+  "toughness": 1,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:stick_iron",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.25"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:stick_iron"
+  }
+}

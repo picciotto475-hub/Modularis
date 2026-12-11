@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.chitin_poison_retaliation_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -49,7 +50,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.chitin_poison_retaliation_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -73,7 +75,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.chitin_poison_retaliation_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -97,7 +100,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.chitin_poison_retaliation_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

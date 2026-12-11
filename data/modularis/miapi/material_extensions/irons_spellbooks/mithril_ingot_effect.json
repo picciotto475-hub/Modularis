@@ -1,0 +1,49 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/mithril_ingot",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": "0.05/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": "0.05/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": "0.05/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": "0.05/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

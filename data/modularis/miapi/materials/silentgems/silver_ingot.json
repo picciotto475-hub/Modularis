@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_silver_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:silver_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 4,
+  "flexibility": 1,
+  "durability": 300,
+  "armor_durability": 12,
+  "enchantability": 20,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "silentgems:silver_ingot",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:silver_ingot"
+  }
+}

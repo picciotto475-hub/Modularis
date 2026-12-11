@@ -1,0 +1,62 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/sourcestone",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_sourcestone_hand": 1
+      },
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10/[collect.add.module.modularis_sourcestone_hand]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "5/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "5/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "5/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "5/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

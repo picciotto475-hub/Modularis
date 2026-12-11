@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.stormium_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:stormium_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 9,
+  "density": 2.85,
+  "flexibility": 3.5,
+  "durability": 1280,
+  "armor_durability": 37,
+  "enchantability": 17,
+  "toughness": 0,
+  "armor_toughness": 5.5,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:stormium_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:stormium_plate"
+  }
+}

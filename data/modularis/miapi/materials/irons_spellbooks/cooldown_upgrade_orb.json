@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_cooldown_upgrade_orb"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:cooldown_upgrade_orb"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "irons_spellbooks:cooldown_upgrade_orb",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:cooldown_upgrade_orb"
+  }
+}

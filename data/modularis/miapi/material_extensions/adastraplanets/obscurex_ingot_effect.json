@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/obscurex_ingot",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_obscurex_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_chance",
+          "value": "0.1/[collect.add.module.modularis_obscurex_part]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "advancednetherite"
+  },
+  "key": "modularis:advancednetherite/netherite_iron",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    },
+    "pickaxe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_iron"
+      ],
+      "gui_stat": {
+        "advnetherite_iron_ore": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_iron_ore"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_iron_ore.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "blade": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_phantom_loot"
+      ],
+      "gui_stat": {
+        "advnetherite_iron_loot": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_iron_loot"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_iron_loot.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    },
+    "hoe": {
+      "fake_item_tag": [
+        "advancednetherite:drops_additional_crops"
+      ],
+      "gui_stat": {
+        "advnetherite_crops": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_crops"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_crops.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:feather_falling": "max([old_level],1)"
+      },
+      "gui_stat": {
+        "advnetherite_phantom": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.advnetherite_phantom"
+          },
+          "description": {
+            "translate": "modularis.material.stat.advnetherite_phantom.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

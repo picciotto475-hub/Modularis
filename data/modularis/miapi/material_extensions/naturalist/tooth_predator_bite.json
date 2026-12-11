@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "key": "modularis:naturalist/tooth",
+  "properties": {
+    "blade_short": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": "0.1",
+          "operation": "+",
+          "target_operation": "**",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "tooth_bite": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.tooth_bite"
+          },
+          "description": {
+            "translate": "modularis.material.stat.tooth_bite.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

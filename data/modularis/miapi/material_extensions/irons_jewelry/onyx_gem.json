@@ -1,0 +1,97 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "key": "modularis:irons_jewelry/onyx",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:crit_damage",
+          "value": "0.3",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_small": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 0,
+          "duration": 1,
+          "target_self": true,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "ij_onyx_proc": {
+          "value": "10",
+          "min": 10,
+          "max": 10,
+          "header": {
+            "translate": "modularis.material.stat.ij_onyx_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_onyx_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_melee_medium": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 0,
+          "duration": 1,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "ij_onyx_proc": {
+          "value": "20",
+          "min": 20,
+          "max": 20,
+          "header": {
+            "translate": "modularis.material.stat.ij_onyx_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_onyx_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_large": {
+      "on_attack_potion": [
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 0,
+          "duration": 1,
+          "target_self": true,
+          "probability": 0.25
+        }
+      ],
+      "gui_stat": {
+        "ij_onyx_proc": {
+          "value": "25",
+          "min": 25,
+          "max": 25,
+          "header": {
+            "translate": "modularis.material.stat.ij_onyx_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_onyx_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

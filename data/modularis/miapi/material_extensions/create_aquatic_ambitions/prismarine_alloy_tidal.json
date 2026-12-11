@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_aquatic_ambitions"
+  },
+  "key": "modularis:create_aquatic_ambitions/prismarine_alloy",
+  "properties": {
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:thorns": "max([old_level],1)"
+      }
+    },
+    "blade": {
+      "fake_enchants": {
+        "minecraft:impaling": "max([old_level],1)"
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "key": "modularis:irons_jewelry/moonstone",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:arrow_damage",
+          "value": "0.2",
+          "operation": "**",
+          "target_operation": "**"
+        }
+      ]
+    },
+    "gem_melee_small": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_10 run summon minecraft:wind_charge ~ ~0.5 ~ {Motion:[0.0d,-1.0d,0.0d]}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_moonstone_proc": {
+          "value": "10",
+          "min": 10,
+          "max": 10,
+          "header": {
+            "translate": "modularis.material.stat.ij_moonstone_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_moonstone_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_melee_medium": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_20 run summon minecraft:wind_charge ~ ~0.5 ~ {Motion:[0.0d,-1.0d,0.0d]}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_moonstone_proc": {
+          "value": "20",
+          "min": 20,
+          "max": 20,
+          "header": {
+            "translate": "modularis.material.stat.ij_moonstone_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_moonstone_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_large": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_25 run summon minecraft:wind_charge ~ ~0.5 ~ {Motion:[0.0d,-1.0d,0.0d]}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_moonstone_proc": {
+          "value": "25",
+          "min": 25,
+          "max": 25,
+          "header": {
+            "translate": "modularis.material.stat.ij_moonstone_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_moonstone_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

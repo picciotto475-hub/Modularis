@@ -1,0 +1,46 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveores"
+  },
+  "translation": {
+    "translate": "material.modularis.immersiveores_enderium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveores:enderium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 25,
+  "density": 1,
+  "flexibility": 1,
+  "durability": 5124,
+  "armor_durability": 321,
+  "enchantability": 30,
+  "toughness": 3,
+  "armor_toughness": 10,
+  "mining_speed": 50,
+  "mining_level": "immersiveores:incorrect_for_enderium_tool",
+  "items": [
+    {
+      "item": "immersiveores:enderium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveores:enderium_nugget",
+      "value": 0.11112
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveores:enderium_ingot"
+  }
+}

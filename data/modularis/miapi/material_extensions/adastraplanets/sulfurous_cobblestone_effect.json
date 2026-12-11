@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/sulfurous_cobblestone",
+  "properties": {
+    "sharp": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:adastraplanets/sulfurous_fire_chance run data merge entity @s {Fire:60}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "sulfurous_fire": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.sulfurous_fire"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sulfurous_fire.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

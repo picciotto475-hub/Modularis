@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/frozen_bone",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_frozen_bone": 1
+      },
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": "0.1/[collect.add.module.modularis_frozen_bone]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

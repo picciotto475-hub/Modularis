@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.glacio_freeze.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

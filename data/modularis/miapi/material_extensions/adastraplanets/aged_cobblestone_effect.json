@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/aged_cobblestone",
+  "properties": {
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "0.1"
+      },
+      "gui_stat": {
+        "aged_durability": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.aged_durability"
+          },
+          "description": {
+            "translate": "modularis.material.stat.aged_durability.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

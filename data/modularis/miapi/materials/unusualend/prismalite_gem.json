@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.prismalite_gem"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:prismalite_gem"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 5.5,
+  "density": 2,
+  "flexibility": 0,
+  "durability": 600,
+  "armor_durability": 14,
+  "enchantability": 20,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 7,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "unusualend:prismalite_gem",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:prismalite_gem"
+  }
+}

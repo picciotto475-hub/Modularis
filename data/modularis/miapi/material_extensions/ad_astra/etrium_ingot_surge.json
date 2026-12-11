@@ -1,5 +1,8 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "ad_astra" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ad_astra"
+  },
   "key": "modularis:ad_astra/etrium_ingot",
   "properties": {
     "head": {
@@ -22,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.etrium_surge.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

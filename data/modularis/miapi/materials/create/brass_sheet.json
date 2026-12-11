@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "translation": {
+    "translate": "material.modularis.brass_sheet"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create:brass_sheet"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5,
+  "density": 2.9,
+  "flexibility": 3.5,
+  "durability": 280,
+  "armor_durability": 11,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "create:brass_sheet",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create:brass_sheet"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/pearlescent",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_pearlescent_hand": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "0.5/[collect.add.module.modularis_pearlescent_hand]",
+          "operation": "+",
+          "slot": "mainhand"
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": "1.5/[collect.add.module.modularis_pearlescent_hand]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

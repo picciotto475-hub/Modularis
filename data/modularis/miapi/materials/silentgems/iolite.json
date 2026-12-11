@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_iolite"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:iolite"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 6.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 753,
+  "armor_durability": 32.0,
+  "enchantability": 10.0,
+  "toughness": 1,
+  "armor_toughness": 1.5,
+  "mining_speed": 7.0,
+  "mining_level": "silentgems:incorrect_for_iolite_tools",
+  "items": [
+    {
+      "item": "silentgems:iolite",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:iolite"
+  }
+}

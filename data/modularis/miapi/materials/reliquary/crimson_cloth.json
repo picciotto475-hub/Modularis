@@ -1,0 +1,38 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.crimson_cloth"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:crimson_cloth"
+  },
+  "groups": [
+    "fabric",
+    "wool"
+  ],
+  "tier": 2,
+  "hardness": 2,
+  "density": 2,
+  "flexibility": 5,
+  "durability": 220,
+  "armor_durability": 9,
+  "enchantability": 18,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "reliquary:crimson_cloth",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:crimson_cloth"
+  }
+}

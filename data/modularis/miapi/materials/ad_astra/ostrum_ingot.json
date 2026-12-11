@@ -34,6 +34,11 @@
       "value": 0.11112
     }
   ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
   "color_palette": {
     "type": "image_generated_item",
     "item": "ad_astra:ostrum_ingot"

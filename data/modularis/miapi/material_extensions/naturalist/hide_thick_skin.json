@@ -1,0 +1,117 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "key": "modularis:naturalist/hide",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_hide_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.03*min(3,[collect.add.module.modularis_hide_part])/[collect.add.module.modularis_hide_part]",
+          "operation": "+",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "hide_thick_skin": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.hide_thick_skin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.hide_thick_skin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_hide_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.03*min(3,[collect.add.module.modularis_hide_part])/[collect.add.module.modularis_hide_part]",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "hide_thick_skin": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.hide_thick_skin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.hide_thick_skin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_hide_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.03*min(3,[collect.add.module.modularis_hide_part])/[collect.add.module.modularis_hide_part]",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "hide_thick_skin": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.hide_thick_skin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.hide_thick_skin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_hide_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.03*min(3,[collect.add.module.modularis_hide_part])/[collect.add.module.modularis_hide_part]",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "hide_thick_skin": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.hide_thick_skin"
+          },
+          "description": {
+            "translate": "modularis.material.stat.hide_thick_skin.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

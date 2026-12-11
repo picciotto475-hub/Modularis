@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_turquoise"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:turquoise"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 4,
+  "hardness": 6.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1521,
+  "armor_durability": 40.0,
+  "enchantability": 15.0,
+  "toughness": 1,
+  "armor_toughness": 1.5,
+  "mining_speed": 8.0,
+  "mining_level": "silentgems:incorrect_for_turquoise_tools",
+  "items": [
+    {
+      "item": "silentgems:turquoise",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:turquoise"
+  }
+}

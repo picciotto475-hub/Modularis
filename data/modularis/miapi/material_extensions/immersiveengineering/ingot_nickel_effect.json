@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "modularis:immersiveengineering/ingot_nickel",
+  "properties": {
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "0.1"
+      },
+      "gui_stat": {
+        "ie_nickel_durability": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.ie_nickel_durability"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ie_nickel_durability.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

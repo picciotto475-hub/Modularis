@@ -1,0 +1,121 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/sky_block",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_sky_weave_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.03*min(3,[collect.add.module.modularis_sky_weave_part])/[collect.add.module.modularis_sky_weave_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "skyweave_gravity": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.skyweave_gravity"
+          },
+          "description": {
+            "translate": "modularis.material.stat.skyweave_gravity.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_sky_weave_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.03*min(3,[collect.add.module.modularis_sky_weave_part])/[collect.add.module.modularis_sky_weave_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "skyweave_gravity": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.skyweave_gravity"
+          },
+          "description": {
+            "translate": "modularis.material.stat.skyweave_gravity.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_sky_weave_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.03*min(3,[collect.add.module.modularis_sky_weave_part])/[collect.add.module.modularis_sky_weave_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "skyweave_gravity": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.skyweave_gravity"
+          },
+          "description": {
+            "translate": "modularis.material.stat.skyweave_gravity.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_sky_weave_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "value": "-0.03*min(3,[collect.add.module.modularis_sky_weave_part])/[collect.add.module.modularis_sky_weave_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "skyweave_gravity": {
+          "value": "3",
+          "min": "3",
+          "max": "9",
+          "header": {
+            "translate": "modularis.material.stat.skyweave_gravity"
+          },
+          "description": {
+            "translate": "modularis.material.stat.skyweave_gravity.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

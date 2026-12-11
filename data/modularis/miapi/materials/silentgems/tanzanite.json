@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_tanzanite"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:tanzanite"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 5.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 753,
+  "armor_durability": 28.0,
+  "enchantability": 15.0,
+  "toughness": 1,
+  "armor_toughness": 1.25,
+  "mining_speed": 9.0,
+  "mining_level": "silentgems:incorrect_for_tanzanite_tools",
+  "items": [
+    {
+      "item": "silentgems:tanzanite",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:tanzanite"
+  }
+}

@@ -19,7 +19,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.permafrost_insulation.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -37,7 +38,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.permafrost_insulation.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -55,7 +57,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.permafrost_insulation.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -73,7 +76,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.permafrost_insulation.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     }

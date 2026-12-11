@@ -1,0 +1,135 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "createfisheryindustry"
+  },
+  "key": "modularis:createfisheryindustry/waxed_leather",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_waxed_leather_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.05*min(3,[collect.add.module.modularis_waxed_leather_part])/[collect.add.module.modularis_waxed_leather_part]",
+          "operation": "+",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "waxed_leather_waterproof": {
+          "value": "5",
+          "min": "5",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof"
+          },
+          "description": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof.description"
+          },
+          "group": "miapi:armor"
+        }
+      },
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_waxed_leather_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.05*min(3,[collect.add.module.modularis_waxed_leather_part])/[collect.add.module.modularis_waxed_leather_part]",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "waxed_leather_waterproof": {
+          "value": "5",
+          "min": "5",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof"
+          },
+          "description": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_waxed_leather_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.05*min(3,[collect.add.module.modularis_waxed_leather_part])/[collect.add.module.modularis_waxed_leather_part]",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "waxed_leather_waterproof": {
+          "value": "5",
+          "min": "5",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof"
+          },
+          "description": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_waxed_leather_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.05*min(3,[collect.add.module.modularis_waxed_leather_part])/[collect.add.module.modularis_waxed_leather_part]",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "waxed_leather_waterproof": {
+          "value": "5",
+          "min": "5",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof"
+          },
+          "description": {
+            "translate": "modularis.material.stat.waxed_leather_waterproof.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  }
+}

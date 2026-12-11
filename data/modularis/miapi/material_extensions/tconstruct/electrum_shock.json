@@ -55,7 +55,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock_retaliation.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -79,7 +80,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock_retaliation.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -103,7 +105,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock_retaliation.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -127,7 +130,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock_retaliation.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -151,7 +155,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -175,7 +180,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -199,7 +205,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -223,7 +230,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -247,7 +255,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -271,7 +280,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.electrum_shock.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

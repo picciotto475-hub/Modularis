@@ -1,0 +1,136 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_deep_dark"
+  },
+  "create_deep_dark:echo_sword": {
+    "key": "tm_arsenal:handle/sword",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/normal",
+        "data": {
+          "material": "modularis:create_deep_dark/echo"
+        },
+        "child": {
+          "blade": {
+            "key": "tm_arsenal:blade/normal",
+            "data": {
+              "material": "modularis:create_deep_dark/echo"
+            },
+            "child": {}
+          }
+        }
+      },
+      "pommel": {
+        "key": "tm_arsenal:pommel/round",
+        "data": {
+          "material": "modularis:create_deep_dark/echo"
+        },
+        "child": {}
+      }
+    }
+  },
+  "create_deep_dark:echo_armor_helmet": {
+    "key": "tm_armory:armor/helmet",
+    "child": {
+      "hat": {
+        "key": "tm_armory:armor/default/helmet",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      }
+    }
+  },
+  "create_deep_dark:echo_armor_chestplate": {
+    "key": "tm_armory:armor/chestplate",
+    "child": {
+      "chest_front": {
+        "key": "tm_armory:armor/default/front_chest",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "chest_back": {
+        "key": "tm_armory:armor/default/back_chest",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "arm_left": {
+        "key": "tm_armory:armor/default/arm_left",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "arm_right": {
+        "key": "tm_armory:armor/default/arm_right",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      }
+    }
+  },
+  "create_deep_dark:echo_armor_leggings": {
+    "key": "tm_armory:armor/pants",
+    "child": {
+      "belt": {
+        "key": "tm_armory:armor/default/belt",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "leg_left": {
+        "key": "tm_armory:armor/default/leg_left",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "leg_right": {
+        "key": "tm_armory:armor/default/leg_right",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      }
+    }
+  },
+  "create_deep_dark:echo_armor_boots": {
+    "key": "tm_armory:armor/boots",
+    "child": {
+      "boot_left": {
+        "key": "tm_armory:armor/default/boot_left",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      },
+      "boot_right": {
+        "key": "tm_armory:armor/default/boot_right",
+        "data": {
+          "properties": {
+            "material": "modularis:create_deep_dark/echo"
+          }
+        }
+      }
+    }
+  }
+}

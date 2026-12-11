@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.pig_iron_tasty.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },

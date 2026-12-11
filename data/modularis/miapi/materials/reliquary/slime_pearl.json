@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.slime_pearl"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:slime_pearl"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "reliquary:slime_pearl",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:slime_pearl"
+  }
+}

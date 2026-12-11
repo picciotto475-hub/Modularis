@@ -1,0 +1,61 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/abyssium_plate",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_abyssium_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.1*min(3,[collect.add.module.modularis_abyssium_part])/[collect.add.module.modularis_abyssium_part]",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_abyssium_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.1*min(3,[collect.add.module.modularis_abyssium_part])/[collect.add.module.modularis_abyssium_part]",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_abyssium_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.1*min(3,[collect.add.module.modularis_abyssium_part])/[collect.add.module.modularis_abyssium_part]",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_abyssium_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.1*min(3,[collect.add.module.modularis_abyssium_part])/[collect.add.module.modularis_abyssium_part]",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

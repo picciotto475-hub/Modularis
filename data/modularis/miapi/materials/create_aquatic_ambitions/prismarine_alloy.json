@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_aquatic_ambitions"
+  },
+  "translation": {
+    "translate": "material.modularis.prismarine_alloy"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_aquatic_ambitions:prismarine_alloy"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 4.5,
+  "density": 3.3,
+  "flexibility": 1,
+  "durability": 200,
+  "armor_durability": 12,
+  "enchantability": 15,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "create_aquatic_ambitions:prismarine_alloy",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_aquatic_ambitions:prismarine_alloy"
+  }
+}

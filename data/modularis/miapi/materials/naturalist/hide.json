@@ -1,0 +1,39 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "translation": {
+    "translate": "material.modularis.hide"
+  },
+  "icon": {
+    "type": "item",
+    "item": "naturalist:hide"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 1,
+  "hardness": 4,
+  "density": 2,
+  "flexibility": 4,
+  "durability": 200,
+  "armor_durability": 7,
+  "enchantability": 8,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "naturalist:hide",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "naturalist:hide"
+  }
+}

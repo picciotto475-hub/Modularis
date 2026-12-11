@@ -30,6 +30,11 @@
       "value": 1.0
     }
   ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
   "color_palette": {
     "type": "image_generated_item",
     "item": "ad_astra:ostrum_plate"

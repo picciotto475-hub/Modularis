@@ -1,0 +1,44 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/blazing_orb",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "duration": 300,
+          "target_self": true,
+          "probability": 0.1
+        },
+        {
+          "potion": "minecraft:instant_damage",
+          "amplifier": 0,
+          "duration": 1,
+          "target_self": false,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "blazing_orb_shockwave": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.blazing_orb_shockwave"
+          },
+          "description": {
+            "translate": "modularis.material.stat.blazing_orb_shockwave.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

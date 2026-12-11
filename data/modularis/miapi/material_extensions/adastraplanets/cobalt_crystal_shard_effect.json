@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/cobalt_crystal_shard",
+  "properties": {
+    "tool_head": {
+      "fake_enchants": {
+        "minecraft:efficiency": "max([old_level],2)"
+      }
+    }
+  }
+}

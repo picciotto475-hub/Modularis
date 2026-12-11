@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "translation": {
+    "translate": "material.modularis.cryptic_eye"
+  },
+  "icon": {
+    "type": "item",
+    "item": "endrem:cryptic_eye"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "endrem:cryptic_eye",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "endrem:cryptic_eye"
+  }
+}

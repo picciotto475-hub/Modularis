@@ -45,7 +45,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.hepatizon_resistance_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -69,7 +70,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.hepatizon_resistance_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -93,7 +95,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.hepatizon_resistance_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -117,7 +120,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.hepatizon_resistance_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

@@ -1,0 +1,23 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_enchantment_industry"
+  },
+  "key": "modularis:create_enchantment_industry/super_experience_nugget",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "fake_enchants": {
+        "minecraft:mending": "max([old_level],1)"
+      }
+    },
+    "gem_armor_handheld": {
+      "fake_enchants": {
+        "minecraft:mending": "max([old_level],1)"
+      }
+    }
+  }
+}

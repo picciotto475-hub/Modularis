@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/witch_eye",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "duration": 80,
+          "target_self": true,
+          "probability": "0.2*[module.gem_power]"
+        }
+      ],
+      "gui_stat": {
+        "witch_eye_regen": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.witch_eye_regen"
+          },
+          "description": {
+            "translate": "modularis.material.stat.witch_eye_regen.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

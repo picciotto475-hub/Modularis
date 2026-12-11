@@ -1,0 +1,32 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/mana_upgrade_orb",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": "50",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:max_mana",
+          "value": "50",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

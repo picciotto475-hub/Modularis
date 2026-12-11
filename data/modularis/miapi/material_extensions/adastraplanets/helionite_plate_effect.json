@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/helionite_plate",
+  "properties": {
+    "handheld": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],2)"
+      }
+    }
+  }
+}

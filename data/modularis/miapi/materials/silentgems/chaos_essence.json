@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_chaos_essence"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:chaos_essence"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "silentgems:chaos_essence",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:chaos_essence"
+  }
+}

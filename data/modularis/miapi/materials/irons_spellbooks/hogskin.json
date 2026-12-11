@@ -1,0 +1,64 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_hogskin"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:hogskin"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 1,
+  "hardness": 3,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 150,
+  "armor_durability": 5,
+  "enchantability": 10,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:hogskin",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    },
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:hogskin"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.cordium_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:cordium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 11,
+  "density": 4.5,
+  "flexibility": 1,
+  "durability": 2800,
+  "armor_durability": 59,
+  "enchantability": 18,
+  "toughness": 2.5,
+  "armor_toughness": 8,
+  "mining_speed": 11.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:cordium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:cordium_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:cordium_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:cordium_ingot"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "translation": {
+    "translate": "material.modularis.galosphere_cured_membrane"
+  },
+  "icon": {
+    "type": "item",
+    "item": "galosphere:cured_membrane"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 2,
+  "hardness": 5.5,
+  "density": 1.5,
+  "flexibility": 7,
+  "durability": 520,
+  "armor_durability": 10,
+  "enchantability": 20,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "galosphere:cured_membrane",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "galosphere:cured_membrane"
+  }
+}

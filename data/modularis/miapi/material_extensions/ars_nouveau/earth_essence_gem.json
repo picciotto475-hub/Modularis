@@ -1,0 +1,67 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/earth_essence",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "30",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.1",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": "1",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "durability": [
+        {
+          "operation": "+",
+          "value": "[module.gem_power]*75"
+        }
+      ],
+      "gui_stat": {
+        "earth_durability": {
+          "value": "75",
+          "min": "75",
+          "max": "75",
+          "header": {
+            "translate": "modularis.material.stat.earth_durability"
+          },
+          "description": {
+            "translate": "modularis.material.stat.earth_durability.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

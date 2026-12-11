@@ -1,0 +1,76 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/citrine",
+  "properties": {
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-1.0/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-1.0/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "-1.0/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    },
+    "handheld": {
+      "luminious_learning": "4",
+      "gui_stat": {
+        "sg_ancient": {
+          "value": "4",
+          "min": "4",
+          "max": "4",
+          "header": {
+            "translate": "modularis.material.stat.sg_ancient"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_ancient.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    },
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "-0.231"
+      },
+      "gui_stat": {
+        "sg_brittle": {
+          "value": "3",
+          "min": "3",
+          "max": "3",
+          "header": {
+            "translate": "modularis.material.stat.sg_brittle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_brittle.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

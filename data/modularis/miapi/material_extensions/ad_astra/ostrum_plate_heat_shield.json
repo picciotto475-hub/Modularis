@@ -28,7 +28,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.ostrum_heat_shield.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -55,7 +56,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.ostrum_heat_shield.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -88,7 +90,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.ostrum_heat_shield.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -115,7 +118,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.ostrum_heat_shield.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     }

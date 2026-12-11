@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/lost_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "durability": [
+        {
+          "operation": "+",
+          "value": "[module.gem_power]*100"
+        }
+      ],
+      "gui_stat": {
+        "lost_eye_durability": {
+          "value": "100",
+          "min": "100",
+          "max": "100",
+          "header": {
+            "translate": "modularis.material.stat.lost_eye_durability"
+          },
+          "description": {
+            "translate": "modularis.material.stat.lost_eye_durability.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

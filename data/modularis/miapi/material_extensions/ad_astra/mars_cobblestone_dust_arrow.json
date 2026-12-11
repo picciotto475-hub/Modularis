@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.mars_dust.description"
-          }
+          },
+          "group": "miapi:projectile"
         }
       }
     }

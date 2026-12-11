@@ -1,0 +1,30 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/black_diamond",
+  "properties": {
+    "default": {
+      "fire_proof": true,
+      "durability": {
+        "operation": "**",
+        "value": "0.538"
+      },
+      "gui_stat": {
+        "sg_sturdy": {
+          "value": "2",
+          "min": "2",
+          "max": "2",
+          "header": {
+            "translate": "modularis.material.stat.sg_sturdy"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_sturdy.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

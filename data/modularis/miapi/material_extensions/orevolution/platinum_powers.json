@@ -26,7 +26,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_purify.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -45,7 +46,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_xp.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -69,7 +71,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -93,7 +96,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -117,7 +121,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -141,7 +146,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.platinum_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

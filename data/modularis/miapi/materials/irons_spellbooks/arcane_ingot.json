@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_arcane_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:arcane_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5.5,
+  "density": 3.5,
+  "flexibility": 1,
+  "durability": 500,
+  "armor_durability": 18,
+  "enchantability": 25,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 7,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:arcane_ingot",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:arcane_ingot"
+  }
+}

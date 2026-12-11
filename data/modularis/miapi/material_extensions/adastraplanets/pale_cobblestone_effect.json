@@ -1,0 +1,19 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/pale_cobblestone",
+  "properties": {
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.05/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

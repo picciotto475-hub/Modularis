@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.obscurex_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:obscurex_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 10,
+  "density": 4.2,
+  "flexibility": 1.5,
+  "durability": 2150,
+  "armor_durability": 53,
+  "enchantability": 17,
+  "toughness": 0,
+  "armor_toughness": 7,
+  "mining_speed": 10.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:obscurex_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:obscurex_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:obscurex_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:obscurex_ingot"
+  }
+}

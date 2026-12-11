@@ -1,0 +1,46 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.spectral_cloth"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:spectral_cloth"
+  },
+  "groups": [
+    "fabric",
+    "wool"
+  ],
+  "tier": 2,
+  "hardness": 1.5,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 200,
+  "armor_durability": 8,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "unusualend:spectral_cloth",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "step_noise_cancel": true
+    },
+    "arrow": {
+      "projectile_impact_sound": false
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:spectral_cloth"
+  }
+}

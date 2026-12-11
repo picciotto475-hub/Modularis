@@ -1,0 +1,111 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "vanillabackport"
+  },
+  "minecraft:wooden_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:wood/wood"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:stone_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:stone/stone"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:copper_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:metal/copper"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:iron_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:metal/iron"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:golden_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:metal/gold"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:diamond_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:crystal/diamond"
+        },
+        "child": {}
+      }
+    }
+  },
+  "minecraft:netherite_spear": {
+    "key": "tm_arsenal:handle/polearm",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "0": {
+        "key": "tm_arsenal:blade/spear",
+        "data": {
+          "material": "miapi:metal/netherite"
+        },
+        "child": {}
+      }
+    }
+  }
+}

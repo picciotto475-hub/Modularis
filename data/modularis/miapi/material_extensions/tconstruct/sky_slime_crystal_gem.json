@@ -26,7 +26,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.durability_bonus.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       },
       "attributes": [
@@ -62,7 +63,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.durability_bonus.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       },
       "attributes": [

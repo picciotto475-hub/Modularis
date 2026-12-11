@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/silver_ingot",
+  "properties": {
+    "blade": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],1)"
+      }
+    }
+  }
+}

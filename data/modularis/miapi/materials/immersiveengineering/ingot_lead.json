@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_ingot_lead"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:ingot_lead"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 3.5,
+  "density": 5.0,
+  "flexibility": 1,
+  "durability": 180,
+  "armor_durability": 11,
+  "enchantability": 9,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:ingot_lead",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveengineering:nugget_lead",
+      "value": 0.11112
+    },
+    {
+      "item": "immersiveengineering:storage_lead",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:ingot_lead"
+  }
+}

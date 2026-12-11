@@ -1,64 +1,140 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "mythicupgrades" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "mythicupgrades"
+  },
   "key": "modularis:mythicupgrades/ruby_ingot",
   "properties": {
     "head": {
       "on_attack_potion": [
-        { "potion": "minecraft:instant_health", "amplifier": 0, "duration": 1, "target_self": true, "probability": 1.0 }
+        {
+          "potion": "minecraft:instant_health",
+          "amplifier": 0,
+          "duration": 1,
+          "target_self": true,
+          "probability": 1.0
+        }
       ],
       "gui_stat": {
         "ruby_lifesteal": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ruby_lifesteal" },
-          "description": { "translate": "modularis.material.stat.ruby_lifesteal.description" }
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.ruby_lifesteal"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ruby_lifesteal.description"
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
     "helmet": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:blood_thirst", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:blood_thirst",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
       ],
       "gui_stat": {
         "ruby_bloodthirst": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ruby_bloodthirst" },
-          "description": { "translate": "modularis.material.stat.ruby_bloodthirst.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.ruby_bloodthirst"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ruby_bloodthirst.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "chest": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:blood_thirst", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:blood_thirst",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
       ],
       "gui_stat": {
         "ruby_bloodthirst": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ruby_bloodthirst" },
-          "description": { "translate": "modularis.material.stat.ruby_bloodthirst.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.ruby_bloodthirst"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ruby_bloodthirst.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "pants": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:blood_thirst", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "belt": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:blood_thirst",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
       ],
       "gui_stat": {
         "ruby_bloodthirst": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ruby_bloodthirst" },
-          "description": { "translate": "modularis.material.stat.ruby_bloodthirst.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.ruby_bloodthirst"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ruby_bloodthirst.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "boot": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:blood_thirst", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+    "boot_left": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:blood_thirst",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
       ],
       "gui_stat": {
         "ruby_bloodthirst": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.ruby_bloodthirst" },
-          "description": { "translate": "modularis.material.stat.ruby_bloodthirst.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.ruby_bloodthirst"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ruby_bloodthirst.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "translation": {
+    "translate": "material.modularis.gingerbread"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_confectionery:gingerbread"
+  },
+  "groups": [
+    "wood"
+  ],
+  "tier": 1,
+  "hardness": 3,
+  "density": 2.0,
+  "flexibility": 1.5,
+  "durability": 110,
+  "armor_durability": 5,
+  "enchantability": 8,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 3,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "create_confectionery:gingerbread",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_confectionery:gingerbread"
+  }
+}

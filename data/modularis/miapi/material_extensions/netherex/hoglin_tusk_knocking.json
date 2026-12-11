@@ -1,0 +1,36 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherex"
+  },
+  "key": "modularis:netherex/hoglin_tusk",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_hoglin_tusk": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": "0.5/[collect.add.module.modularis_hoglin_tusk]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "hoglin_tusk_knocking": {
+          "value": "0.5",
+          "min": "0.5",
+          "max": "0.5",
+          "header": {
+            "translate": "modularis.material.stat.hoglin_tusk_knocking"
+          },
+          "description": {
+            "translate": "modularis.material.stat.hoglin_tusk_knocking.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

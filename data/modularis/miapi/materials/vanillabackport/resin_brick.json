@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "vanillabackport"
+  },
+  "translation": {
+    "translate": "material.modularis.resin_brick"
+  },
+  "icon": {
+    "type": "item",
+    "item": "minecraft:resin_brick"
+  },
+  "groups": [
+    "stone"
+  ],
+  "tier": 1,
+  "hardness": 4,
+  "density": 3,
+  "flexibility": 0,
+  "durability": 131,
+  "enchantability": 5,
+  "toughness": 1,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_stone_tool",
+  "textures": [
+    "rough"
+  ],
+  "items": [
+    {
+      "item": "minecraft:resin_brick",
+      "value": 1.0
+    },
+    {
+      "item": "minecraft:resin_bricks",
+      "value": 4.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "minecraft:resin_brick"
+  }
+}

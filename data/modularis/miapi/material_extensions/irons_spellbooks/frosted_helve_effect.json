@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/frosted_helve",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_irons_ice_staff": 1
+      },
+      "attributes": [
+        {
+          "attribute": "irons_spellbooks:ice_spell_power",
+          "value": "0.05/[collect.add.module.modularis_irons_ice_staff]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

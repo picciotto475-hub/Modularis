@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "key": "modularis:create_confectionery/bar_of_black_chocolate",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "create_confectionery:stimulation",
+          "amplifier": 0,
+          "duration": 120,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "dark_chocolate_stimulation": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "create_confectionery:stimulation",
+          "amplifier": 0,
+          "duration": 120,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "dark_chocolate_stimulation": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "create_confectionery:stimulation",
+          "amplifier": 0,
+          "duration": 120,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "dark_chocolate_stimulation": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "create_confectionery:stimulation",
+          "amplifier": 0,
+          "duration": 120,
+          "target_self": true,
+          "probability": 0.2
+        }
+      ],
+      "gui_stat": {
+        "dark_chocolate_stimulation": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.dark_chocolate_stimulation.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

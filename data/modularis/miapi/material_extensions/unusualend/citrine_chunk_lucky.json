@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/citrine_chunk",
+  "properties": {
+    "tool": {
+      "fake_enchants": {
+        "minecraft:fortune": "max([old_level],1)"
+      }
+    }
+  }
+}

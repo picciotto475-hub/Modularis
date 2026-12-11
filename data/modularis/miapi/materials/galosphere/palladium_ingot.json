@@ -1,0 +1,41 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "translation": {
+    "translate": "material.modularis.galosphere_palladium_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "galosphere:palladium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 2,
+  "hardness": 3,
+  "density": 3,
+  "flexibility": 5,
+  "durability": 250,
+  "armor_durability": 12,
+  "enchantability": 9,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "galosphere:palladium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "galosphere:palladium_nugget",
+      "value": 0.11112
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "galosphere:palladium_ingot"
+  }
+}

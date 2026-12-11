@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_aquatic_ambitions"
+  },
+  "key": "modularis:create_aquatic_ambitions/prismarine_alloy_rod",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_prismarine_rod": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": "0.25/[collect.add.module.modularis_prismarine_rod]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

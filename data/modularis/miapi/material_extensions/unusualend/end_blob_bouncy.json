@@ -1,0 +1,19 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/end_blob",
+  "properties": {
+    "blade_short": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": "1",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "translation": {
+    "translate": "material.modularis.naturalist_fur"
+  },
+  "icon": {
+    "type": "item",
+    "item": "naturalist:fur"
+  },
+  "groups": [
+    "fabric"
+  ],
+  "tier": 1,
+  "hardness": 2.5,
+  "density": 1.6,
+  "flexibility": 5,
+  "durability": 160,
+  "armor_durability": 6,
+  "enchantability": 10,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "naturalist:fur",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "naturalist:fur"
+  }
+}

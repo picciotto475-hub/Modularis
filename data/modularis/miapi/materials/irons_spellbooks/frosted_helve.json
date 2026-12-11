@@ -1,0 +1,43 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_frosted_helve"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:frosted_helve"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 3,
+  "hardness": 4.5,
+  "density": 3,
+  "flexibility": 3,
+  "durability": 400,
+  "enchantability": 20,
+  "toughness": 1,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "properties": {
+    "handle": {
+      "durability": {
+        "operation": "**",
+        "value": "0.2"
+      }
+    }
+  },
+  "items": [
+    {
+      "item": "irons_spellbooks:frosted_helve",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:frosted_helve"
+  }
+}

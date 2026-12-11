@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherex"
+  },
+  "translation": {
+    "translate": "material.modularis.wither_bone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherex:wither_bone"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 3,
+  "hardness": 5.5,
+  "density": 4.5,
+  "flexibility": 3.5,
+  "durability": 230,
+  "armor_durability": 10,
+  "enchantability": 9,
+  "toughness": 1.2,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "netherex:wither_bone",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherex:wither_bone"
+  }
+}

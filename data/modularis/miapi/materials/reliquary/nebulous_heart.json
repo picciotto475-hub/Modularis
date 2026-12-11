@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "translation": {
+    "translate": "material.modularis.nebulous_heart"
+  },
+  "icon": {
+    "type": "item",
+    "item": "reliquary:nebulous_heart"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "reliquary:nebulous_heart",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "reliquary:nebulous_heart"
+  }
+}

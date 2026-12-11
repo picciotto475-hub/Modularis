@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/chelicerae",
+  "properties": {
+    "blade": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:reliquary/chelicerae_venom run effect give @s minecraft:poison 3 0"
+          ],
+          "runAt": "DEFENDER",
+          "onMeleeAttack": true
+        }
+      ],
+      "gui_stat": {
+        "chelicerae_venom": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.chelicerae_venom"
+          },
+          "description": {
+            "translate": "modularis.material.stat.chelicerae_venom.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

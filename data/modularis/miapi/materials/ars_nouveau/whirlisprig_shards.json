@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "translation": {
+    "translate": "material.modularis.whirlisprig_shards"
+  },
+  "icon": {
+    "type": "item",
+    "item": "ars_nouveau:whirlisprig_shards"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "ars_nouveau:whirlisprig_shards",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "ars_nouveau:whirlisprig_shards"
+  }
+}

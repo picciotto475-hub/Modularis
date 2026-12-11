@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_divine_soulshard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:divine_soulshard"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "irons_spellbooks:divine_soulshard",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:divine_soulshard"
+  }
+}

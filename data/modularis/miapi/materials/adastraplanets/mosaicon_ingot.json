@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.mosaicon_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:mosaicon_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 10,
+  "density": 4.0,
+  "flexibility": 1.5,
+  "durability": 2100,
+  "armor_durability": 52,
+  "enchantability": 20,
+  "toughness": 0,
+  "armor_toughness": 7,
+  "mining_speed": 10.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:mosaicon_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:mosaicon_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:mosaicon_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:mosaicon_ingot"
+  }
+}

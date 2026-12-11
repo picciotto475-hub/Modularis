@@ -1,0 +1,86 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/sapphire",
+  "properties": {
+    "helmet": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "1.0/1",
+          "operation": "+",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1/1",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "2.0/4",
+          "operation": "+",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "handheld": {
+      "fake_enchants": {
+        "minecraft:impaling": "max([old_level],2)"
+      }
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    },
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "-0.167"
+      },
+      "gui_stat": {
+        "sg_brittle": {
+          "value": "2",
+          "min": "2",
+          "max": "2",
+          "header": {
+            "translate": "modularis.material.stat.sg_brittle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_brittle.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

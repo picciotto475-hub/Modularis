@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/prismalite_gem",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:blindness",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "prismalite_dazzle": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.prismalite_dazzle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.prismalite_dazzle.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:blindness",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "prismalite_dazzle": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.prismalite_dazzle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.prismalite_dazzle.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:blindness",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "prismalite_dazzle": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.prismalite_dazzle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.prismalite_dazzle.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:blindness",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "prismalite_dazzle": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.prismalite_dazzle"
+          },
+          "description": {
+            "translate": "modularis.material.stat.prismalite_dazzle.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

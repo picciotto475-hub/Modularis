@@ -1,0 +1,36 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "modularis:create/brass_ingot",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_brass_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_chance",
+          "value": "0.05/[collect.add.module.modularis_brass_part]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "gui_stat": {
+        "brass_precision": {
+          "value": "5",
+          "min": "0",
+          "max": "5",
+          "header": {
+            "translate": "modularis.material.stat.brass_precision"
+          },
+          "description": {
+            "translate": "modularis.material.stat.brass_precision.description"
+          },
+          "group": "miapi:melee_modifier"
+        }
+      }
+    }
+  }
+}

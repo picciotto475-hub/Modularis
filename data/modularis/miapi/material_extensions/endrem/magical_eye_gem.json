@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/magical_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:endrem/magical_eye_chance at @s run summon minecraft:evoker_fangs ~ ~ ~"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "magical_eye_fangs": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.magical_eye_fangs"
+          },
+          "description": {
+            "translate": "modularis.material.stat.magical_eye_fangs.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

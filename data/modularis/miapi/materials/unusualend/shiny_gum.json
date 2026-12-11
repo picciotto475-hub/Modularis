@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.shiny_gum"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:shiny_gum"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "unusualend:shiny_gum",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:shiny_gum"
+  }
+}

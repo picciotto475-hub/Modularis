@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_white_diamond"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:white_diamond"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 5,
+  "hardness": 8.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 2033,
+  "armor_durability": 44.0,
+  "enchantability": 14.0,
+  "toughness": 1,
+  "armor_toughness": 4.0,
+  "mining_speed": 12.0,
+  "mining_level": "silentgems:incorrect_for_white_diamond_tools",
+  "items": [
+    {
+      "item": "silentgems:white_diamond",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:white_diamond"
+  }
+}

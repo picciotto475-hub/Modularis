@@ -1,0 +1,121 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "key": "modularis:create_confectionery/cocoa_butter",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_cocoa_butter_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_cocoa_butter_part])/[collect.add.module.modularis_cocoa_butter_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "cocoa_butter_slippery": {
+          "value": "2",
+          "min": "2",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_cocoa_butter_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_cocoa_butter_part])/[collect.add.module.modularis_cocoa_butter_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "cocoa_butter_slippery": {
+          "value": "2",
+          "min": "2",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_cocoa_butter_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_cocoa_butter_part])/[collect.add.module.modularis_cocoa_butter_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "cocoa_butter_slippery": {
+          "value": "2",
+          "min": "2",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_cocoa_butter_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": "0.02*min(3,[collect.add.module.modularis_cocoa_butter_part])/[collect.add.module.modularis_cocoa_butter_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "cocoa_butter_slippery": {
+          "value": "2",
+          "min": "2",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cocoa_butter_slippery.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

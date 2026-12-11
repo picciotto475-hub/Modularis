@@ -25,7 +25,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.venombone_venom.description"
-          }
+          },
+          "group": "miapi:projectile"
         }
       }
     },
@@ -49,7 +50,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.venombone_melee_venom.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

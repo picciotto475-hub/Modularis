@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_mithril_weave"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:mithril_weave"
+  },
+  "groups": [
+    "fabric"
+  ],
+  "tier": 5,
+  "hardness": 7,
+  "density": 2,
+  "flexibility": 4,
+  "durability": 600,
+  "armor_durability": 37,
+  "enchantability": 30,
+  "toughness": 0,
+  "armor_toughness": 2,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:mithril_weave",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:mithril_weave"
+  }
+}

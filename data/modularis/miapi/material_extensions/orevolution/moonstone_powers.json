@@ -26,7 +26,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_purify.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -45,7 +46,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_xp.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -83,7 +85,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_quickness": {
           "value": "0.25",
@@ -94,7 +97,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_quickness.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_knockback": {
           "value": "10",
@@ -105,7 +109,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_knockback.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -143,7 +148,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_quickness": {
           "value": "0.25",
@@ -154,7 +160,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_quickness.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_knockback": {
           "value": "10",
@@ -165,7 +172,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_knockback.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -203,7 +211,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_quickness": {
           "value": "0.25",
@@ -214,7 +223,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_quickness.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_knockback": {
           "value": "10",
@@ -225,7 +235,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_knockback.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
@@ -263,7 +274,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_strength.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_quickness": {
           "value": "0.25",
@@ -274,7 +286,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_quickness.description"
-          }
+          },
+          "group": "miapi:on_hit"
         },
         "moonstone_knockback": {
           "value": "10",
@@ -285,7 +298,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.moonstone_knockback.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     }

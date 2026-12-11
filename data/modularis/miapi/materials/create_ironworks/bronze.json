@@ -1,0 +1,41 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_ironworks"
+  },
+  "translation": {
+    "translate": "material.modularis.ironworks_bronze"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_ironworks:bronze_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 4.75,
+  "density": 3.25,
+  "flexibility": 1,
+  "durability": 465,
+  "armor_durability": 23,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 5.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "create_ironworks:bronze_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "create_ironworks:bronze_nugget",
+      "value": 0.11112
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_ironworks:bronze_ingot"
+  }
+}

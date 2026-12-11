@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "key": "modularis:netherexp/netherite_plating",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "([module.gem_power] * 5 + 10)/100",
+          "operation": "*",
+          "target_operation": "*"
+        }
+      ]
+    }
+  }
+}

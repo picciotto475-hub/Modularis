@@ -1,11 +1,19 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "born_in_chaos_v1" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "born_in_chaos_v1"
+  },
   "key": "modularis:born_in_chaos_v1/orbofthe_summoner",
-  "hidden_groups": ["gem_melee"],
+  "hidden_groups": [
+    "gem_melee"
+  ],
   "properties": {
     "gem_melee_handheld": {
       "durability": [
-        { "operation": "+", "value": "200" }
+        {
+          "operation": "+",
+          "value": "200"
+        }
       ],
       "ability_context": [
         {
@@ -25,14 +33,28 @@
       ],
       "gui_stat": {
         "orbofthe_summoner_durability_bonus": {
-          "value": "200", "min": 200, "max": 200,
-          "header": { "translate": "modularis.material.stat.durability_bonus" },
-          "description": { "translate": "modularis.material.stat.durability_bonus.description" }
+          "value": "200",
+          "min": 200,
+          "max": 200,
+          "header": {
+            "translate": "modularis.material.stat.durability_bonus"
+          },
+          "description": {
+            "translate": "modularis.material.stat.durability_bonus.description"
+          },
+          "group": "miapi:misc"
         },
         "orbofthe_summoner_summon_cooldown": {
-          "value": "15", "min": 15, "max": 15,
-          "header": { "translate": "modularis.material.stat.summon_minions_cooldown" },
-          "description": { "translate": "modularis.material.stat.summon_minions_cooldown.description" }
+          "value": "15",
+          "min": 15,
+          "max": 15,
+          "header": {
+            "translate": "modularis.material.stat.summon_minions_cooldown"
+          },
+          "description": {
+            "translate": "modularis.material.stat.summon_minions_cooldown.description"
+          },
+          "group": "miapi:misc"
         }
       }
     }

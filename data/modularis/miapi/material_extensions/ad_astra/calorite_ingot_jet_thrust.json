@@ -24,20 +24,7 @@
           "target_operation": "*",
           "slot": "head"
         }
-      ],
-      "gui_stat": {
-        "calorite_jet_thrust": {
-          "value": "1.5",
-          "min": "1.5",
-          "max": "4.5",
-          "header": {
-            "translate": "modularis.material.stat.calorite_jet_thrust"
-          },
-          "description": {
-            "translate": "modularis.material.stat.calorite_jet_thrust.description"
-          }
-        }
-      }
+      ]
     },
     "chest": {
       "module_stats": {
@@ -58,20 +45,7 @@
           "target_operation": "*",
           "slot": "chest"
         }
-      ],
-      "gui_stat": {
-        "calorite_jet_thrust": {
-          "value": "1.5",
-          "min": "1.5",
-          "max": "4.5",
-          "header": {
-            "translate": "modularis.material.stat.calorite_jet_thrust"
-          },
-          "description": {
-            "translate": "modularis.material.stat.calorite_jet_thrust.description"
-          }
-        }
-      }
+      ]
     },
     "pants": {
       "module_stats": {
@@ -92,20 +66,7 @@
           "target_operation": "*",
           "slot": "legs"
         }
-      ],
-      "gui_stat": {
-        "calorite_jet_thrust": {
-          "value": "1.5",
-          "min": "1.5",
-          "max": "4.5",
-          "header": {
-            "translate": "modularis.material.stat.calorite_jet_thrust"
-          },
-          "description": {
-            "translate": "modularis.material.stat.calorite_jet_thrust.description"
-          }
-        }
-      }
+      ]
     },
     "boot": {
       "module_stats": {
@@ -126,20 +87,7 @@
           "target_operation": "*",
           "slot": "feet"
         }
-      ],
-      "gui_stat": {
-        "calorite_jet_thrust": {
-          "value": "1.5",
-          "min": "1.5",
-          "max": "4.5",
-          "header": {
-            "translate": "modularis.material.stat.calorite_jet_thrust"
-          },
-          "description": {
-            "translate": "modularis.material.stat.calorite_jet_thrust.description"
-          }
-        }
-      }
+      ]
     }
   }
 }

@@ -1,0 +1,50 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.helionite_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:helionite_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 8,
+  "density": 3.8,
+  "flexibility": 1,
+  "durability": 1450,
+  "armor_durability": 45,
+  "enchantability": 17,
+  "toughness": 0,
+  "armor_toughness": 5.0,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:helionite_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:helionite_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:helionite_block",
+      "value": 9.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:helionite_ingot"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/catalyzing_gland",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "on_kill_explosion": {
+        "strength": 1.5,
+        "chance": 1,
+        "destroyBlocks": false,
+        "entityStrength": 4,
+        "entityMaxDamage": 6,
+        "entityRadius": 3
+      },
+      "gui_stat": {
+        "catalyzing_gland_blast": {
+          "value": "6",
+          "min": "6",
+          "max": "6",
+          "header": {
+            "translate": "modularis.material.stat.catalyzing_gland_blast"
+          },
+          "description": {
+            "translate": "modularis.material.stat.catalyzing_gland_blast.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

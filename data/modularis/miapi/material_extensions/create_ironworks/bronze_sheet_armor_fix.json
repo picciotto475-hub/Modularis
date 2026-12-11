@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_ironworks"
+  },
+  "key": "modularis:create_ironworks/bronze_sheet",
+  "properties": {
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0.25/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": "0.25/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    }
+  }
+}

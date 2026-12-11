@@ -30,25 +30,40 @@
           },
           "description": {
             "translate": "modularis.material.stat.verdite_saturation_chance.description"
-          }
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
     "hoe": {
       "fake_enchants": {
         "minecraft:fortune": "[old_level]+1"
-      },
+      }
+    },
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
+      ],
       "gui_stat": {
-        "verdite_hoe_fortune": {
+        "verdite_regeneration": {
           "value": 1,
-          "min": 1,
+          "min": 0,
           "max": 1,
           "header": {
-            "translate": "modularis.material.stat.verdite_hoe_fortune"
+            "translate": "modularis.material.stat.verdite_regeneration"
           },
           "description": {
-            "translate": "modularis.material.stat.verdite_hoe_fortune.description"
-          }
+            "translate": "modularis.material.stat.verdite_regeneration.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

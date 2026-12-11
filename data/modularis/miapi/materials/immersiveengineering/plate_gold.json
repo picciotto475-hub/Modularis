@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_plate_gold"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:plate_gold"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 4,
+  "density": 2.63,
+  "flexibility": 3,
+  "durability": 30,
+  "armor_durability": 6,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 0.1,
+  "mining_speed": 12,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "properties": {
+    "default": {
+      "fake_item_tag": [
+        "minecraft:piglin_loved"
+      ],
+      "durability": {
+        "operation": "**",
+        "value": "-0.15"
+      }
+    },
+    "armor": {
+      "is_piglin_gold": true,
+      "durability": {
+        "operation": "**",
+        "value": "0.10"
+      }
+    },
+    "axe": {
+      "attributes": [
+        {
+          "attribute": "generic.attack_damage",
+          "value": "-1.5",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "item": "immersiveengineering:plate_gold",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:plate_gold"
+  }
+}

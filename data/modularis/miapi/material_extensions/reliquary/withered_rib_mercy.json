@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/withered_rib",
+  "properties": {
+    "blade": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],2)"
+      }
+    }
+  }
+}

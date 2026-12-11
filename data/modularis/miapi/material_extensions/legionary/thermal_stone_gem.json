@@ -1,0 +1,27 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "legionary"
+  },
+  "key": "modularis:legionary/thermal_stone",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_small": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],1)"
+      }
+    },
+    "gem_melee_medium": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],1)"
+      }
+    },
+    "gem_large": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],2)"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.tholinar_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:tholinar_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9.5,
+  "density": 4.3,
+  "flexibility": 1,
+  "durability": 1850,
+  "armor_durability": 50,
+  "enchantability": 14,
+  "toughness": 0,
+  "armor_toughness": 6,
+  "mining_speed": 10.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:tholinar_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:tholinar_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:tholinar_block",
+      "value": 9.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:tholinar_ingot"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_ruby"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:ruby"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 3,
+  "hardness": 5.0,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 34.0,
+  "enchantability": 12.0,
+  "toughness": 1,
+  "armor_toughness": 1.0,
+  "mining_speed": 6.0,
+  "mining_level": "silentgems:incorrect_for_ruby_tools",
+  "items": [
+    {
+      "item": "silentgems:ruby",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:ruby"
+  }
+}

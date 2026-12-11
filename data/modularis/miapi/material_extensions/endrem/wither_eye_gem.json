@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/wither_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:endrem/wither_eye_chance run effect give @s minecraft:wither 4 1"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "wither_eye_wither": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.wither_eye_wither"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wither_eye_wither.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

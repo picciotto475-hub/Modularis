@@ -17,7 +17,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tungsten_xp.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -45,7 +46,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tungsten_knockback.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       },
       "is_piglin_gold": true,
@@ -72,7 +74,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tungsten_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -95,7 +98,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tungsten_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -118,7 +122,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tungsten_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -126,6 +131,31 @@
       "is_piglin_gold": true,
       "fake_enchants": {
         "minecraft:protection": "max([old_level],1)"
+      },
+      "passive_potion": [
+        {
+          "potion": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "tungsten_fire_resistance": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.tungsten_fire_resistance"
+          },
+          "description": {
+            "translate": "modularis.material.stat.tungsten_fire_resistance.description"
+          },
+          "group": "miapi:armor"
+        }
       }
     },
     "belt": {

@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "key": "modularis:netherexp/wraithing_flesh",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "wraithing_flesh_grasp": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "wraithing_flesh_grasp": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "wraithing_flesh_grasp": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "wraithing_flesh_grasp": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wraithing_flesh_grasp.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

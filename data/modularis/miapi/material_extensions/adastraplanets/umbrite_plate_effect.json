@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/umbrite_plate",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_umbrite_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "miapi:generic.crit_damage",
+          "value": "0.2/[collect.add.module.modularis_umbrite_part]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

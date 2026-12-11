@@ -1,0 +1,39 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "upgrade_aquatic"
+  },
+  "translation": {
+    "translate": "material.modularis.prismarine_rod"
+  },
+  "icon": {
+    "type": "item",
+    "item": "upgrade_aquatic:prismarine_rod"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 3.2,
+  "flexibility": 3,
+  "durability": 400,
+  "enchantability": 17,
+  "toughness": 1,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "upgrade_aquatic:prismarine_rod",
+      "value": 1.0
+    },
+    {
+      "item": "upgrade_aquatic:prismarine_rod_bundle",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "upgrade_aquatic:prismarine_rod"
+  }
+}

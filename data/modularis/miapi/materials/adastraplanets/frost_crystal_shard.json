@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.frost_crystal_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:frost_crystal_shard"
+  },
+  "groups": [
+    "crystal",
+    "gem"
+  ],
+  "tier": 4,
+  "hardness": 7.0,
+  "density": 0.5,
+  "flexibility": 0,
+  "durability": 620,
+  "armor_durability": 18,
+  "enchantability": 16,
+  "toughness": 0,
+  "mining_speed": 7,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "adastraplanets:frost_crystal_shard",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:frost_crystal_cluster",
+      "value": 0.25
+    },
+    {
+      "item": "adastraplanets:frost_crystal_block",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:frost_crystal_shard"
+  }
+}

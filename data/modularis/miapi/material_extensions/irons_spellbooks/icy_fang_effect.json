@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "key": "modularis:irons_spellbooks/icy_fang",
+  "properties": {
+    "sharp": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_spellbooks/icy_fang_slow_chance run effect give @s minecraft:slowness 3 1"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "irons_icy_fang_slow": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.irons_icy_fang_slow"
+          },
+          "description": {
+            "translate": "modularis.material.stat.irons_icy_fang_slow.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

@@ -7,7 +7,8 @@
   "properties": {
     "default": {
       "emissive": {
-        "block": 9
+        "block": 9,
+        "sky": 9
       },
       "gui_stat": {
         "celestite_glow": {
@@ -19,7 +20,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.celestite_glow.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     }

@@ -1,0 +1,85 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "reliquary"
+  },
+  "key": "modularis:reliquary/kraken_shell_fragment",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_kraken_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": "0.15*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "head"
+        }
+      ]
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_kraken_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": "0.15*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_kraken_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": "0.15*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_kraken_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "1*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:player.submerged_mining_speed",
+          "value": "0.15*min(3,[collect.add.module.modularis_kraken_part])/[collect.add.module.modularis_kraken_part]",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    }
+  }
+}

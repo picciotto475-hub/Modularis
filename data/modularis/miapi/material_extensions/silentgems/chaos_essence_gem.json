@@ -1,0 +1,38 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/chaos_essence",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:silentgems/chaos run effect give @s minecraft:nausea 4 0",
+            "execute if predicate modularis:silentgems/chaos run effect give @s minecraft:weakness 4 0"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "sg_chaos": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.sg_chaos"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sg_chaos.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

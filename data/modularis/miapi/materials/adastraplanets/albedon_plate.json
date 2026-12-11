@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.albedon_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:albedon_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 11,
+  "density": 3.07,
+  "flexibility": 3,
+  "durability": 2200,
+  "armor_durability": 46,
+  "enchantability": 22,
+  "toughness": 0,
+  "armor_toughness": 8,
+  "mining_speed": 11.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:albedon_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:albedon_plate"
+  }
+}

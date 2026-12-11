@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "translation": {
+    "translate": "material.modularis.ie_plate_hop_graphite"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveengineering:plate_hop_graphite"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 3,
+  "hardness": 5,
+  "density": 1.65,
+  "flexibility": 2,
+  "durability": 256,
+  "armor_durability": 10,
+  "enchantability": 12,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 6.5,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "immersiveengineering:plate_hop_graphite",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveengineering:plate_hop_graphite"
+  }
+}

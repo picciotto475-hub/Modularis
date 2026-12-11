@@ -1,0 +1,17 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/corrupted_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "fake_enchants": {
+        "minecraft:looting": "max([old_level],min(3,[module.gem_power]))"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.pallorite_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:pallorite_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 8,
+  "density": 3.4,
+  "flexibility": 1.5,
+  "durability": 1350,
+  "armor_durability": 43,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 4.0,
+  "mining_speed": 9,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:pallorite_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:pallorite_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:pallorite_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:pallorite_ingot"
+  }
+}

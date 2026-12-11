@@ -1,5 +1,8 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "mythicupgrades" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "mythicupgrades"
+  },
   "key": "modularis:mythicupgrades/sapphire_ingot",
   "properties": {
     "head": {
@@ -17,50 +20,110 @@
       }
     },
     "helmet": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:damage_deflection", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:damage_deflection",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
       ],
       "gui_stat": {
         "sapphire_deflection": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.sapphire_deflection" },
-          "description": { "translate": "modularis.material.stat.sapphire_deflection.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.sapphire_deflection"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sapphire_deflection.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "chest": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:damage_deflection", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:damage_deflection",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
       ],
       "gui_stat": {
         "sapphire_deflection": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.sapphire_deflection" },
-          "description": { "translate": "modularis.material.stat.sapphire_deflection.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.sapphire_deflection"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sapphire_deflection.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "pants": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:damage_deflection", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "belt": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:damage_deflection",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
       ],
       "gui_stat": {
         "sapphire_deflection": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.sapphire_deflection" },
-          "description": { "translate": "modularis.material.stat.sapphire_deflection.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.sapphire_deflection"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sapphire_deflection.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "boot": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:damage_deflection", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+    "boot_left": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:damage_deflection",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
       ],
       "gui_stat": {
         "sapphire_deflection": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.sapphire_deflection" },
-          "description": { "translate": "modularis.material.stat.sapphire_deflection.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.sapphire_deflection"
+          },
+          "description": {
+            "translate": "modularis.material.stat.sapphire_deflection.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

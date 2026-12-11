@@ -1,0 +1,13 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create"
+  },
+  "key": "miapi:metal/copper",
+  "items": [
+    {
+      "item": "create:copper_nugget",
+      "value": 0.11112
+    }
+  ]
+}

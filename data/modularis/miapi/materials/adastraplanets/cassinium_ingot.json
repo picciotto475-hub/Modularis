@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.cassinium_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:cassinium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9,
+  "density": 4.4,
+  "flexibility": 1,
+  "durability": 1900,
+  "armor_durability": 51,
+  "enchantability": 16,
+  "toughness": 1.5,
+  "armor_toughness": 6.5,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:cassinium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:cassinium_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:cassinium_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:cassinium_ingot"
+  }
+}

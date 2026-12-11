@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "key": "modularis:create_confectionery/gingerbread",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "gingerbread_crunch": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.gingerbread_crunch"
+          },
+          "description": {
+            "translate": "modularis.material.stat.gingerbread_crunch.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "gingerbread_crunch": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.gingerbread_crunch"
+          },
+          "description": {
+            "translate": "modularis.material.stat.gingerbread_crunch.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "gingerbread_crunch": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.gingerbread_crunch"
+          },
+          "description": {
+            "translate": "modularis.material.stat.gingerbread_crunch.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 0,
+          "duration": 60,
+          "target_self": true,
+          "probability": 0.1
+        }
+      ],
+      "gui_stat": {
+        "gingerbread_crunch": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.gingerbread_crunch"
+          },
+          "description": {
+            "translate": "modularis.material.stat.gingerbread_crunch.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

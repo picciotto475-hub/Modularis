@@ -1,0 +1,50 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.igneum_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:igneum_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 9,
+  "density": 4.0,
+  "flexibility": 1,
+  "durability": 1550,
+  "armor_durability": 46,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 5.5,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:igneum_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:igneum_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:igneum_block",
+      "value": 9.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:igneum_ingot"
+  }
+}

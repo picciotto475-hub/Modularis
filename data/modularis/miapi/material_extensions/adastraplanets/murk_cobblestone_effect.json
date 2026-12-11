@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/murk_cobblestone",
+  "properties": {
+    "arrow_head": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:adastraplanets/murk_darkness_chance run effect give @s minecraft:darkness 5 0"
+          ],
+          "onRangedAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "murk_darkness": {
+          "value": "25",
+          "min": "25",
+          "max": "25",
+          "header": {
+            "translate": "modularis.material.stat.murk_darkness"
+          },
+          "description": {
+            "translate": "modularis.material.stat.murk_darkness.description"
+          },
+          "group": "miapi:projectile"
+        }
+      }
+    }
+  }
+}

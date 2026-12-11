@@ -26,7 +26,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.durability_bonus.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     },
@@ -47,7 +48,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.durability_bonus.description"
-          }
+          },
+          "group": "miapi:misc"
         },
         "ender_slime_crystal_blink": {
           "value": 15,
@@ -58,7 +60,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.ender_slime_crystal_blink.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       },
       "on_hit_potion": [

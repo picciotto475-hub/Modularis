@@ -1,0 +1,38 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "translation": {
+    "translate": "material.modularis.black_icicle"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherexp:black_icicle"
+  },
+  "groups": [
+    "crystal",
+    "stone"
+  ],
+  "tier": 2,
+  "hardness": 5,
+  "density": 3,
+  "flexibility": 0,
+  "durability": 200,
+  "armor_durability": 8,
+  "enchantability": 8,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "netherexp:black_icicle",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherexp:black_icicle"
+  }
+}

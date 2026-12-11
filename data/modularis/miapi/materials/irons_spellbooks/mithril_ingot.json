@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_mithril_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:mithril_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 4,
+  "hardness": 7,
+  "density": 2,
+  "flexibility": 2,
+  "durability": 1600,
+  "armor_durability": 33,
+  "enchantability": 22,
+  "toughness": 1,
+  "armor_toughness": 2,
+  "mining_speed": 9,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:mithril_ingot",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:mithril_ingot"
+  }
+}

@@ -36,7 +36,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tconstruct_handle_durability.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     },
@@ -71,7 +72,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tconstruct_handle_durability.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     },
@@ -106,7 +108,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tconstruct_handle_durability.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     },
@@ -141,7 +144,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.tconstruct_handle_durability.description"
-          }
+          },
+          "group": "miapi:misc"
         }
       }
     }

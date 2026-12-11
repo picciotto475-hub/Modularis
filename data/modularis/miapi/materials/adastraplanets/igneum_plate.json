@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.igneum_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:igneum_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 9,
+  "density": 3.0,
+  "flexibility": 3,
+  "durability": 1240,
+  "armor_durability": 36,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 5.5,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:igneum_plate",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:igneum_plate"
+  }
+}

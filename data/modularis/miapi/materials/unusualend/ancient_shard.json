@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.ancient_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:ancient_shard"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 4,
+  "hardness": 7,
+  "density": 3,
+  "flexibility": 1,
+  "durability": 1009,
+  "armor_durability": 20,
+  "enchantability": 16,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 8,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "unusualend:ancient_shard",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:ancient_shard"
+  }
+}

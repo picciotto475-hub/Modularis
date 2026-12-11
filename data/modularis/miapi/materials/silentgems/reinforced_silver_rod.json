@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "translation": {
+    "translate": "material.modularis.silentgems_reinforced_silver_rod"
+  },
+  "icon": {
+    "type": "item",
+    "item": "silentgems:reinforced_silver_rod"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 3,
+  "hardness": 4.5,
+  "density": 3.5,
+  "flexibility": 3,
+  "durability": 600,
+  "armor_durability": 0,
+  "enchantability": 14,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "silentgems:reinforced_silver_rod",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.667"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "silentgems:reinforced_silver_rod"
+  }
+}

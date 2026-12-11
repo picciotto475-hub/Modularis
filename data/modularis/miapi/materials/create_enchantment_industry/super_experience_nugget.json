@@ -1,0 +1,24 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_enchantment_industry"
+  },
+  "translation": {
+    "translate": "material.modularis.super_experience_nugget"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_enchantment_industry:super_experience_nugget"
+  },
+  "enchantability": 0,
+  "items": [
+    {
+      "item": "create_enchantment_industry:super_experience_nugget",
+      "value": 0.11112
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_enchantment_industry:super_experience_nugget"
+  }
+}

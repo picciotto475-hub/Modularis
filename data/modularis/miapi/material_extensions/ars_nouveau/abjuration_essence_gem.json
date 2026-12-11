@@ -1,0 +1,65 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/abjuration_essence",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "30",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.warding",
+          "value": "2",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:ars_nouveau/abjuration_dispel_chance run effect clear @s"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "abjuration_dispel": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.abjuration_dispel"
+          },
+          "description": {
+            "translate": "modularis.material.stat.abjuration_dispel.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

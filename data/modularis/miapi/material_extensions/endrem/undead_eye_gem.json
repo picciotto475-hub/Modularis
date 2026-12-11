@@ -1,0 +1,17 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/undead_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "fake_enchants": {
+        "minecraft:smite": "max([old_level],[module.gem_power])"
+      }
+    }
+  }
+}

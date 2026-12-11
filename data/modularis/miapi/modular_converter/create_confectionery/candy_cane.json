@@ -1,0 +1,140 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "create_confectionery:candy_cane_sword": {
+    "key": "tm_arsenal:handle/sword",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/normal",
+        "data": {
+          "material": "modularis:create_confectionery/candy_cane"
+        },
+        "child": {
+          "blade": {
+            "key": "tm_arsenal:blade/normal",
+            "data": {
+              "material": "modularis:create_confectionery/candy_cane"
+            },
+            "child": {}
+          }
+        }
+      },
+      "pommel": {
+        "key": "tm_arsenal:pommel/round",
+        "data": {
+          "material": "modularis:create_confectionery/candy_cane"
+        },
+        "child": {}
+      }
+    }
+  },
+  "create_confectionery:candy_cane_pickaxe": {
+    "key": "tm_arsenal:handle/tool",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/tool_adapter",
+        "child": {
+          "tool_head": {
+            "key": "tm_arsenal:tool/pickaxe_front",
+            "data": {
+              "material": "modularis:create_confectionery/candy_cane"
+            },
+            "child": {
+              "tool_back": {
+                "key": "tm_arsenal:tool/pickaxe_back",
+                "data": {
+                  "material": "modularis:create_confectionery/candy_cane"
+                },
+                "child": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "create_confectionery:candy_cane_axe": {
+    "key": "tm_arsenal:handle/tool",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/tool_adapter",
+        "child": {
+          "tool_head": {
+            "key": "tm_arsenal:tool/axe_front",
+            "data": {
+              "material": "modularis:create_confectionery/candy_cane"
+            },
+            "child": {
+              "tool_back": {
+                "key": "tm_arsenal:tool/tool_back",
+                "data": {
+                  "material": "modularis:create_confectionery/candy_cane"
+                },
+                "child": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "create_confectionery:candy_cane_hoe": {
+    "key": "tm_arsenal:handle/tool",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/tool_adapter",
+        "child": {
+          "tool_head": {
+            "key": "tm_arsenal:tool/hoe_front",
+            "data": {
+              "material": "modularis:create_confectionery/candy_cane"
+            },
+            "child": {
+              "tool_back": {
+                "key": "tm_arsenal:tool/tool_back",
+                "data": {
+                  "material": "modularis:create_confectionery/candy_cane"
+                },
+                "child": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "create_confectionery:candy_cane_shovel": {
+    "key": "tm_arsenal:handle/tool",
+    "data": {
+      "material": "miapi:wood/wood"
+    },
+    "child": {
+      "guard": {
+        "key": "tm_arsenal:guard/tool_adapter",
+        "child": {
+          "tool_head": {
+            "key": "tm_arsenal:tool/shovel",
+            "data": {
+              "material": "modularis:create_confectionery/candy_cane"
+            },
+            "child": {}
+          }
+        }
+      }
+    }
+  }
+}

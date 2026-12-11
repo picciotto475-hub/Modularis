@@ -28,7 +28,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_crit_damage.description"
-          }
+          },
+          "group": "miapi:melee_modifier"
         }
       }
     },
@@ -136,7 +137,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_multi_break.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -174,7 +176,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_multi_break.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -212,7 +215,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_multi_break.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -250,7 +254,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_multi_break.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -280,7 +285,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_armor.description"
-          }
+          },
+          "group": "miapi:armor"
         },
         "steel_plating_speed": {
           "value": "-10",
@@ -291,7 +297,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_speed.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -321,7 +328,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_armor.description"
-          }
+          },
+          "group": "miapi:armor"
         },
         "steel_plating_speed": {
           "value": "-10",
@@ -332,7 +340,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_speed.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -362,7 +371,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_armor.description"
-          }
+          },
+          "group": "miapi:armor"
         },
         "steel_plating_speed": {
           "value": "-10",
@@ -373,7 +383,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_speed.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -403,7 +414,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_armor.description"
-          }
+          },
+          "group": "miapi:armor"
         },
         "steel_plating_speed": {
           "value": "-10",
@@ -414,7 +426,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.steel_plating_speed.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     }

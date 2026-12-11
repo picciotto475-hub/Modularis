@@ -1,0 +1,101 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_deep_dark"
+  },
+  "key": "modularis:create_deep_dark/echo",
+  "properties": {
+    "chest": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.1/4",
+          "operation": "+",
+          "slot": "chest"
+        }
+      ]
+    },
+    "pants": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.2/3",
+          "operation": "+",
+          "slot": "legs"
+        }
+      ]
+    },
+    "boot": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": "0.2/2",
+          "operation": "+",
+          "slot": "feet"
+        }
+      ]
+    },
+    "blade": {
+      "damage_command": [
+        {
+          "command": [
+            "effect give @s minecraft:weakness 5 1",
+            "effect give @s minecraft:darkness 5 1"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "echo_sword_hit": {
+          "value": "5",
+          "min": "5",
+          "max": "5",
+          "header": {
+            "translate": "modularis.material.stat.echo_sword_hit"
+          },
+          "description": {
+            "translate": "modularis.material.stat.echo_sword_hit.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "minecraft:resistance",
+          "amplifier": 1,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        },
+        {
+          "potion": "minecraft:strength",
+          "amplifier": 1,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "echo_armor_wear": {
+          "value": 2,
+          "min": 0,
+          "max": 2,
+          "header": {
+            "translate": "modularis.material.stat.echo_armor_wear"
+          },
+          "description": {
+            "translate": "modularis.material.stat.echo_armor_wear.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

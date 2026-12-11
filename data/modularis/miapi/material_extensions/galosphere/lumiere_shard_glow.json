@@ -1,0 +1,25 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "key": "modularis:galosphere/lumiere_shard",
+  "properties": {
+    "default": {
+      "gui_stat": {
+        "lumiere_glow": {
+          "value": "10",
+          "min": "10",
+          "max": "10",
+          "header": {
+            "translate": "modularis.material.stat.lumiere_glow"
+          },
+          "description": {
+            "translate": "modularis.material.stat.lumiere_glow.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  }
+}

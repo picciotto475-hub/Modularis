@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "translation": {
+    "translate": "material.modularis.phasmo_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherexp:phasmo_shard"
+  },
+  "groups": [
+    "crystal"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 1.5,
+  "flexibility": 1,
+  "durability": 220,
+  "armor_durability": 8,
+  "enchantability": 16,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "netherexp:phasmo_shard",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherexp:phasmo_shard"
+  }
+}

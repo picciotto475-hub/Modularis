@@ -1,0 +1,22 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/chorus_cane",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_chorus_cane": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "value": "0.5/[collect.add.module.modularis_chorus_cane]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

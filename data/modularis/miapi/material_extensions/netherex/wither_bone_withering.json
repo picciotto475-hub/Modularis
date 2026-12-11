@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherex"
+  },
+  "key": "modularis:netherex/wither_bone",
+  "properties": {
+    "blade": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:netherex/wither_bone_chance run effect give @s minecraft:wither 3 0"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "wither_bone_wither": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.wither_bone_wither"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wither_bone_wither.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

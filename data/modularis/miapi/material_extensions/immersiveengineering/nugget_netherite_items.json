@@ -1,0 +1,13 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "miapi:metal/netherite",
+  "items": [
+    {
+      "item": "immersiveengineering:nugget_netherite",
+      "value": 0.11112
+    }
+  ]
+}

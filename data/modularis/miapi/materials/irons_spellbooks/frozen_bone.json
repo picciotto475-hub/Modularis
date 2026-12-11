@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_frozen_bone"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:frozen_bone"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 5,
+  "density": 4.5,
+  "flexibility": 4,
+  "durability": 200,
+  "armor_durability": 10,
+  "enchantability": 8,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:frozen_bone",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:frozen_bone"
+  }
+}

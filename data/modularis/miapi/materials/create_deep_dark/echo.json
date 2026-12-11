@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_deep_dark"
+  },
+  "translation": {
+    "translate": "material.modularis.create_deep_dark_echo"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_deep_dark:echo_ingot"
+  },
+  "groups": [
+    "smithing"
+  ],
+  "tier": 5,
+  "hardness": 7,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 2109,
+  "armor_durability": 39,
+  "enchantability": 16,
+  "toughness": 3,
+  "armor_toughness": 3.0,
+  "mining_speed": 9,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "create_deep_dark:echo_ingot",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_deep_dark:echo_ingot"
+  }
+}

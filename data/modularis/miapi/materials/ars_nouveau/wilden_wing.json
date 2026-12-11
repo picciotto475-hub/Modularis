@@ -1,0 +1,38 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "translation": {
+    "translate": "material.modularis.wilden_wing"
+  },
+  "icon": {
+    "type": "item",
+    "item": "ars_nouveau:wilden_wing"
+  },
+  "groups": [
+    "fabric",
+    "fletching"
+  ],
+  "tier": 1,
+  "hardness": 2.5,
+  "density": 1,
+  "flexibility": 6,
+  "durability": 120,
+  "armor_durability": 6,
+  "enchantability": 14,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "ars_nouveau:wilden_wing",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "ars_nouveau:wilden_wing"
+  }
+}

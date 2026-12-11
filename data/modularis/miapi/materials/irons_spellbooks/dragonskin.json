@@ -1,0 +1,64 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_dragonskin"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:dragonskin"
+  },
+  "groups": [
+    "fabric",
+    "sinew",
+    "leather"
+  ],
+  "tier": 5,
+  "hardness": 6,
+  "density": 1.5,
+  "flexibility": 5,
+  "durability": 600,
+  "armor_durability": 33,
+  "enchantability": 20,
+  "toughness": 0,
+  "armor_toughness": 1.0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:dragonskin",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "can_walk_on_snow": true
+    },
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ]
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:dragonskin"
+  }
+}

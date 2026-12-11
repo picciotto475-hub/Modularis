@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.mordrine_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:mordrine_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 11,
+  "density": 4.2,
+  "flexibility": 1.5,
+  "durability": 2700,
+  "armor_durability": 58,
+  "enchantability": 18,
+  "toughness": 0,
+  "armor_toughness": 8,
+  "mining_speed": 11.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:mordrine_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:mordrine_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:mordrine_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:mordrine_ingot"
+  }
+}

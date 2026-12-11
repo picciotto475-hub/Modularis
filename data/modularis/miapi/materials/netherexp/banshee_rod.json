@@ -1,0 +1,49 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "translation": {
+    "translate": "material.modularis.banshee_rod"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherexp:banshee_rod"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 2,
+  "hardness": 3.5,
+  "density": 2.5,
+  "flexibility": 4,
+  "durability": 450,
+  "armor_durability": 0,
+  "enchantability": 20,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 5,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "netherexp:banshee_rod",
+      "value": 1.0
+    },
+    {
+      "item": "netherexp:banshee_powder",
+      "value": 0.5
+    }
+  ],
+  "properties": {
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.2"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherexp:banshee_rod"
+  }
+}

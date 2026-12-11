@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "translation": {
+    "translate": "material.modularis.chorus_cane"
+  },
+  "icon": {
+    "type": "item",
+    "item": "unusualend:chorus_cane"
+  },
+  "groups": [
+    "rod"
+  ],
+  "tier": 1,
+  "hardness": 2.5,
+  "density": 1.5,
+  "flexibility": 4,
+  "durability": 120,
+  "armor_durability": 0,
+  "enchantability": 14,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "unusualend:chorus_cane",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "handheld": {
+      "durability": {
+        "operation": "**",
+        "value": "0.05"
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "unusualend:chorus_cane"
+  }
+}

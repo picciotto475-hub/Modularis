@@ -1,0 +1,14 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "key": "modularis:naturalist/antler",
+  "properties": {
+    "blade": {
+      "fake_enchants": {
+        "minecraft:sweeping_edge": "max([old_level],1)"
+      }
+    }
+  }
+}

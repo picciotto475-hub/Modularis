@@ -1,0 +1,46 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveores"
+  },
+  "translation": {
+    "translate": "material.modularis.immersiveores_vibranium"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveores:vibranium_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 11,
+  "density": 2,
+  "flexibility": 1,
+  "durability": 2547,
+  "armor_durability": 160,
+  "enchantability": 30,
+  "toughness": 3,
+  "armor_toughness": 3,
+  "mining_speed": 30,
+  "mining_level": "immersiveores:incorrect_for_vibranium_tool",
+  "items": [
+    {
+      "item": "immersiveores:vibranium_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveores:vibranium_nugget",
+      "value": 0.11112
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveores:vibranium_ingot"
+  }
+}

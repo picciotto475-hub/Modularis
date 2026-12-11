@@ -1,0 +1,85 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "key": "modularis:naturalist/fur",
+  "properties": {
+    "helmet": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ],
+      "gui_stat": {
+        "naturalist_fur_warmth": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "front_chest": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ],
+      "gui_stat": {
+        "naturalist_fur_warmth": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "belt": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ],
+      "gui_stat": {
+        "naturalist_fur_warmth": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot_left": {
+      "fake_item_tag": [
+        "minecraft:freeze_immune_wearables"
+      ],
+      "gui_stat": {
+        "naturalist_fur_warmth": {
+          "value": "1",
+          "min": "1",
+          "max": "1",
+          "header": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth"
+          },
+          "description": {
+            "translate": "modularis.material.stat.naturalist_fur_warmth.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

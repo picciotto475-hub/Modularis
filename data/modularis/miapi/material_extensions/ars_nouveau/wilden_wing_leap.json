@@ -1,0 +1,149 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/wilden_wing",
+  "properties": {
+    "helmet": {
+      "module_stats": {
+        "modularis_wilden_wing_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.04*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-0.08*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "head"
+        }
+      ],
+      "gui_stat": {
+        "wilden_wing_leap": {
+          "value": "4",
+          "min": "4",
+          "max": "12",
+          "header": {
+            "translate": "modularis.material.stat.wilden_wing_leap"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wilden_wing_leap.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "chest": {
+      "module_stats": {
+        "modularis_wilden_wing_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.04*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-0.08*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "chest"
+        }
+      ],
+      "gui_stat": {
+        "wilden_wing_leap": {
+          "value": "4",
+          "min": "4",
+          "max": "12",
+          "header": {
+            "translate": "modularis.material.stat.wilden_wing_leap"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wilden_wing_leap.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "pants": {
+      "module_stats": {
+        "modularis_wilden_wing_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.04*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-0.08*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "legs"
+        }
+      ],
+      "gui_stat": {
+        "wilden_wing_leap": {
+          "value": "4",
+          "min": "4",
+          "max": "12",
+          "header": {
+            "translate": "modularis.material.stat.wilden_wing_leap"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wilden_wing_leap.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "boot": {
+      "module_stats": {
+        "modularis_wilden_wing_part": 1
+      },
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.04*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "value": "-0.08*min(3,[collect.add.module.modularis_wilden_wing_part])/[collect.add.module.modularis_wilden_wing_part]",
+          "operation": "*",
+          "target_operation": "*",
+          "slot": "feet"
+        }
+      ],
+      "gui_stat": {
+        "wilden_wing_leap": {
+          "value": "4",
+          "min": "4",
+          "max": "12",
+          "header": {
+            "translate": "modularis.material.stat.wilden_wing_leap"
+          },
+          "description": {
+            "translate": "modularis.material.stat.wilden_wing_leap.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    }
+  }
+}

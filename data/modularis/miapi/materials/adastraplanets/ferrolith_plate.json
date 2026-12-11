@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.ferrolith_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:ferrolith_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9.5,
+  "density": 3.6,
+  "flexibility": 2.5,
+  "durability": 1560,
+  "armor_durability": 40,
+  "enchantability": 12,
+  "toughness": 1.5,
+  "armor_toughness": 6.5,
+  "mining_speed": 9.5,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:ferrolith_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:ferrolith_plate"
+  }
+}

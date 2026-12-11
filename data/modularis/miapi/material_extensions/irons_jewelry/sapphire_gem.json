@@ -1,0 +1,97 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_jewelry"
+  },
+  "key": "modularis:irons_jewelry/sapphire",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "irons_lib:dodge_chance",
+          "value": "0.06",
+          "operation": "+"
+        }
+      ]
+    },
+    "gem_melee_small": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_10 run data merge entity @s {TicksFrozen:220}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_sapphire_proc": {
+          "value": "10",
+          "min": 10,
+          "max": 10,
+          "header": {
+            "translate": "modularis.material.stat.ij_sapphire_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_sapphire_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_melee_medium": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_20 run data merge entity @s {TicksFrozen:220}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_sapphire_proc": {
+          "value": "20",
+          "min": 20,
+          "max": 20,
+          "header": {
+            "translate": "modularis.material.stat.ij_sapphire_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_sapphire_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "gem_large": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:irons_jewelry/chance_25 run data merge entity @s {TicksFrozen:220}"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ij_sapphire_proc": {
+          "value": "25",
+          "min": 25,
+          "max": 25,
+          "header": {
+            "translate": "modularis.material.stat.ij_sapphire_proc"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ij_sapphire_proc.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

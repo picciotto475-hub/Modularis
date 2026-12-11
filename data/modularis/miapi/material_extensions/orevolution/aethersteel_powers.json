@@ -17,7 +17,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_execute.description"
-          }
+          },
+          "group": "miapi:melee_modifier"
         }
       }
     },
@@ -33,7 +34,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_autosmelt.description"
-          }
+          },
+          "group": "miapi:mining"
         }
       }
     },
@@ -53,17 +55,6 @@
         }
       ],
       "gui_stat": {
-        "aethersteel_health": {
-          "value": "2",
-          "min": "2",
-          "max": "2",
-          "header": {
-            "translate": "modularis.material.stat.aethersteel_health"
-          },
-          "description": {
-            "translate": "modularis.material.stat.aethersteel_health.description"
-          }
-        },
         "aethersteel_knockback": {
           "value": "20",
           "min": "20",
@@ -73,7 +64,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_knockback.description"
-          }
+          },
+          "group": "miapi:enchant"
         }
       },
       "fake_enchants": {
@@ -96,17 +88,6 @@
         }
       ],
       "gui_stat": {
-        "aethersteel_health": {
-          "value": "2",
-          "min": "2",
-          "max": "2",
-          "header": {
-            "translate": "modularis.material.stat.aethersteel_health"
-          },
-          "description": {
-            "translate": "modularis.material.stat.aethersteel_health.description"
-          }
-        },
         "aethersteel_knockback": {
           "value": "20",
           "min": "20",
@@ -116,7 +97,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -136,17 +118,6 @@
         }
       ],
       "gui_stat": {
-        "aethersteel_health": {
-          "value": "2",
-          "min": "2",
-          "max": "2",
-          "header": {
-            "translate": "modularis.material.stat.aethersteel_health"
-          },
-          "description": {
-            "translate": "modularis.material.stat.aethersteel_health.description"
-          }
-        },
         "aethersteel_knockback": {
           "value": "20",
           "min": "20",
@@ -156,7 +127,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },
@@ -176,17 +148,6 @@
         }
       ],
       "gui_stat": {
-        "aethersteel_health": {
-          "value": "2",
-          "min": "2",
-          "max": "2",
-          "header": {
-            "translate": "modularis.material.stat.aethersteel_health"
-          },
-          "description": {
-            "translate": "modularis.material.stat.aethersteel_health.description"
-          }
-        },
         "aethersteel_knockback": {
           "value": "20",
           "min": "20",
@@ -196,7 +157,8 @@
           },
           "description": {
             "translate": "modularis.material.stat.aethersteel_knockback.description"
-          }
+          },
+          "group": "miapi:armor"
         }
       }
     },

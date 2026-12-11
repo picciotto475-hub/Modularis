@@ -1,0 +1,46 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "translation": {
+    "translate": "material.modularis.mirrorweave"
+  },
+  "icon": {
+    "type": "item",
+    "item": "ars_nouveau:mirrorweave"
+  },
+  "groups": [
+    "fabric",
+    "wool"
+  ],
+  "tier": 1,
+  "hardness": 1,
+  "density": 2,
+  "flexibility": 5,
+  "durability": 180,
+  "armor_durability": 6,
+  "enchantability": 20,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 0,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "ars_nouveau:mirrorweave",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "boot": {
+      "step_noise_cancel": true
+    },
+    "arrow": {
+      "projectile_impact_sound": false
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "ars_nouveau:mirrorweave"
+  }
+}

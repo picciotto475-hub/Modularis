@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "advancednetherite"
+  },
+  "translation": {
+    "translate": "material.modularis.netherite_gold"
+  },
+  "icon": {
+    "type": "item",
+    "item": "advancednetherite:netherite_gold_ingot"
+  },
+  "groups": [
+    "smithing"
+  ],
+  "tier": 5,
+  "hardness": 8,
+  "density": 2,
+  "flexibility": 3,
+  "durability": 2298,
+  "armor_durability": 41,
+  "enchantability": 25,
+  "toughness": 3,
+  "armor_toughness": 3.5,
+  "mining_speed": 20,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "advancednetherite:netherite_gold_ingot",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "advancednetherite:netherite_gold_ingot"
+  }
+}

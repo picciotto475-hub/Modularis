@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/albedon_ingot",
+  "properties": {
+    "helmet": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],3)"
+      }
+    },
+    "front_chest": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],3)"
+      }
+    },
+    "belt": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],3)"
+      }
+    },
+    "boot_left": {
+      "fake_enchants": {
+        "minecraft:projectile_protection": "max([old_level],3)"
+      }
+    }
+  }
+}

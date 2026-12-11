@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/shiny_gum",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:regeneration",
+          "amplifier": 1,
+          "duration": 100,
+          "target_self": true,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "shiny_gum_chew": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.shiny_gum_chew"
+          },
+          "description": {
+            "translate": "modularis.material.stat.shiny_gum_chew.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

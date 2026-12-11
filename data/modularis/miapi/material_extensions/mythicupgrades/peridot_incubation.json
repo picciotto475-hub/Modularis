@@ -1,64 +1,140 @@
 {
-  "load_condition": { "type": "mod_loaded", "mod": "mythicupgrades" },
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "mythicupgrades"
+  },
   "key": "modularis:mythicupgrades/peridot_ingot",
   "properties": {
     "head": {
       "on_attack_potion": [
-        { "potion": "mythicupgrades:lethal_incubation", "amplifier": 0, "duration": 100, "target_self": false, "probability": 1.0 }
+        {
+          "potion": "mythicupgrades:lethal_incubation",
+          "amplifier": 0,
+          "duration": 100,
+          "target_self": false,
+          "probability": 1.0
+        }
       ],
       "gui_stat": {
         "peridot_incubation": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.peridot_incubation" },
-          "description": { "translate": "modularis.material.stat.peridot_incubation.description" }
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "header": {
+            "translate": "modularis.material.stat.peridot_incubation"
+          },
+          "description": {
+            "translate": "modularis.material.stat.peridot_incubation.description"
+          },
+          "group": "miapi:on_hit"
         }
       }
     },
     "helmet": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:miasma", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:miasma",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "head"
+        }
       ],
       "gui_stat": {
         "peridot_miasma": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.peridot_miasma" },
-          "description": { "translate": "modularis.material.stat.peridot_miasma.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.peridot_miasma"
+          },
+          "description": {
+            "translate": "modularis.material.stat.peridot_miasma.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "chest": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:miasma", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "front_chest": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:miasma",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "chest"
+        }
       ],
       "gui_stat": {
         "peridot_miasma": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.peridot_miasma" },
-          "description": { "translate": "modularis.material.stat.peridot_miasma.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.peridot_miasma"
+          },
+          "description": {
+            "translate": "modularis.material.stat.peridot_miasma.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "pants": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:miasma", "amplifier": 2, "duration": 200, "target_self": true, "probability": 1.0 }
+    "belt": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:miasma",
+          "amplifier": 3,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "legs"
+        }
       ],
       "gui_stat": {
         "peridot_miasma": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.peridot_miasma" },
-          "description": { "translate": "modularis.material.stat.peridot_miasma.description" }
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "header": {
+            "translate": "modularis.material.stat.peridot_miasma"
+          },
+          "description": {
+            "translate": "modularis.material.stat.peridot_miasma.description"
+          },
+          "group": "miapi:armor"
         }
       }
     },
-    "boot": {
-      "on_attack_potion": [
-        { "potion": "mythicupgrades:miasma", "amplifier": 1, "duration": 200, "target_self": true, "probability": 1.0 }
+    "boot_left": {
+      "passive_potion": [
+        {
+          "potion": "mythicupgrades:miasma",
+          "amplifier": 2,
+          "ambient": 1,
+          "show_particles": 0,
+          "show_icon": 1,
+          "probability": 1,
+          "equipment_slot": "feet"
+        }
       ],
       "gui_stat": {
         "peridot_miasma": {
-          "value": 1, "min": 0, "max": 1,
-          "header": { "translate": "modularis.material.stat.peridot_miasma" },
-          "description": { "translate": "modularis.material.stat.peridot_miasma.description" }
+          "value": 3,
+          "min": 0,
+          "max": 3,
+          "header": {
+            "translate": "modularis.material.stat.peridot_miasma"
+          },
+          "description": {
+            "translate": "modularis.material.stat.peridot_miasma.description"
+          },
+          "group": "miapi:armor"
         }
       }
     }

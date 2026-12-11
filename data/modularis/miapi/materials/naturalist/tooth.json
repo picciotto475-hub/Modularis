@@ -1,0 +1,42 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "naturalist"
+  },
+  "translation": {
+    "translate": "material.modularis.tooth"
+  },
+  "icon": {
+    "type": "item",
+    "item": "naturalist:tooth"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 5.5,
+  "density": 3.5,
+  "flexibility": 2,
+  "durability": 170,
+  "armor_durability": 8,
+  "enchantability": 8,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "naturalist:tooth",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "head": {
+      "fracturing": "20"
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "naturalist:tooth"
+  }
+}

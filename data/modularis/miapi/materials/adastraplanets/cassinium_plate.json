@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.cassinium_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:cassinium_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 6,
+  "hardness": 9,
+  "density": 3.3,
+  "flexibility": 3,
+  "durability": 1520,
+  "armor_durability": 40,
+  "enchantability": 16,
+  "toughness": 1,
+  "armor_toughness": 6.5,
+  "mining_speed": 10,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:cassinium_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:cassinium_plate"
+  }
+}

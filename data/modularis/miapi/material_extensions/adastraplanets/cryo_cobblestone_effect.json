@@ -1,0 +1,109 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "key": "modularis:adastraplanets/cryo_cobblestone",
+  "properties": {
+    "helmet": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "cryo_geyser": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.cryo_geyser"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cryo_geyser.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "front_chest": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "cryo_geyser": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.cryo_geyser"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cryo_geyser.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "belt": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "cryo_geyser": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.cryo_geyser"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cryo_geyser.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    },
+    "boot_left": {
+      "on_hit_potion": [
+        {
+          "potion": "minecraft:slowness",
+          "amplifier": 1,
+          "duration": 60,
+          "target_self": false,
+          "probability": 0.15
+        }
+      ],
+      "gui_stat": {
+        "cryo_geyser": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.cryo_geyser"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cryo_geyser.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

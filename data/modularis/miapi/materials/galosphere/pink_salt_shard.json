@@ -1,0 +1,60 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "galosphere"
+  },
+  "translation": {
+    "translate": "material.modularis.galosphere_pink_salt_shard"
+  },
+  "icon": {
+    "type": "item",
+    "item": "galosphere:pink_salt_shard"
+  },
+  "groups": [
+    "crystal",
+    "stone"
+  ],
+  "tier": 2,
+  "hardness": 3.5,
+  "density": 2.5,
+  "flexibility": 0,
+  "durability": 180,
+  "armor_durability": 8,
+  "enchantability": 10,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_iron_tool",
+  "items": [
+    {
+      "item": "galosphere:pink_salt_shard",
+      "value": 1.0
+    }
+  ],
+  "properties": {
+    "default": {
+      "durability": {
+        "operation": "**",
+        "value": "0.15"
+      },
+      "gui_stat": {
+        "pink_salt_preserve": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.pink_salt_preserve"
+          },
+          "description": {
+            "translate": "modularis.material.stat.pink_salt_preserve.description"
+          },
+          "group": "miapi:misc"
+        }
+      }
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "galosphere:pink_salt_shard"
+  }
+}

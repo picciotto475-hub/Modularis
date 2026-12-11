@@ -1,0 +1,46 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveores"
+  },
+  "translation": {
+    "translate": "material.modularis.immersiveores_vulpus"
+  },
+  "icon": {
+    "type": "item",
+    "item": "immersiveores:vulpus_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 5,
+  "hardness": 17,
+  "density": 1,
+  "flexibility": 1,
+  "durability": 3078,
+  "armor_durability": 193,
+  "enchantability": 30,
+  "toughness": 3,
+  "armor_toughness": 7,
+  "mining_speed": 40,
+  "mining_level": "immersiveores:incorrect_for_vulpus_tool",
+  "items": [
+    {
+      "item": "immersiveores:vulpus_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "immersiveores:vulpus_nugget",
+      "value": 0.11112
+    }
+  ],
+  "properties": {
+    "default": {
+      "fire_proof": true
+    }
+  },
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "immersiveores:vulpus_ingot"
+  }
+}

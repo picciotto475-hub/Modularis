@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.nitralis_plate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:nitralis_plate"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 10.5,
+  "density": 3.0,
+  "flexibility": 3.5,
+  "durability": 1920,
+  "armor_durability": 44,
+  "enchantability": 18,
+  "toughness": 0,
+  "armor_toughness": 7.5,
+  "mining_speed": 11,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:nitralis_plate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:nitralis_plate"
+  }
+}

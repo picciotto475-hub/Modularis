@@ -1,0 +1,15 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "unusualend"
+  },
+  "key": "modularis:unusualend/shiny_crystal",
+  "properties": {
+    "handheld": {
+      "module_stats": {
+        "modularis_shiny_crystal": 1
+      },
+      "leeching": "5/[collect.add.module.modularis_shiny_crystal]"
+    }
+  }
+}

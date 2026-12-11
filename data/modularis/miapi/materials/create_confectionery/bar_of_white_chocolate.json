@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "create_confectionery"
+  },
+  "translation": {
+    "translate": "material.modularis.bar_of_white_chocolate"
+  },
+  "icon": {
+    "type": "item",
+    "item": "create_confectionery:bar_of_white_chocolate"
+  },
+  "groups": [
+    "stone"
+  ],
+  "tier": 1,
+  "hardness": 3,
+  "density": 2.5,
+  "flexibility": 1,
+  "durability": 90,
+  "armor_durability": 5,
+  "enchantability": 15,
+  "toughness": 0,
+  "armor_toughness": 0,
+  "mining_speed": 3,
+  "mining_level": "minecraft:incorrect_for_wooden_tool",
+  "items": [
+    {
+      "item": "create_confectionery:bar_of_white_chocolate",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "create_confectionery:bar_of_white_chocolate"
+  }
+}

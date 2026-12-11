@@ -1,0 +1,45 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "adastraplanets"
+  },
+  "translation": {
+    "translate": "material.modularis.tempestine_ingot"
+  },
+  "icon": {
+    "type": "item",
+    "item": "adastraplanets:tempestine_ingot"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 7,
+  "hardness": 10.5,
+  "density": 4.2,
+  "flexibility": 1.5,
+  "durability": 2450,
+  "armor_durability": 56,
+  "enchantability": 17,
+  "toughness": 0,
+  "armor_toughness": 7.5,
+  "mining_speed": 11,
+  "mining_level": "minecraft:incorrect_for_netherite_tool",
+  "items": [
+    {
+      "item": "adastraplanets:tempestine_ingot",
+      "value": 1.0
+    },
+    {
+      "item": "adastraplanets:tempestine_nugget",
+      "value": 0.11112
+    },
+    {
+      "item": "adastraplanets:tempestine_block",
+      "value": 9.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "adastraplanets:tempestine_ingot"
+  }
+}

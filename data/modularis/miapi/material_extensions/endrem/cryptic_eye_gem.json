@@ -1,0 +1,29 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/cryptic_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "luminious_learning": "3*[module.gem_power]",
+      "gui_stat": {
+        "cryptic_eye_xp": {
+          "value": "3",
+          "min": "3",
+          "max": "3",
+          "header": {
+            "translate": "modularis.material.stat.cryptic_eye_xp"
+          },
+          "description": {
+            "translate": "modularis.material.stat.cryptic_eye_xp.description"
+          },
+          "group": "miapi:mining"
+        }
+      }
+    }
+  }
+}

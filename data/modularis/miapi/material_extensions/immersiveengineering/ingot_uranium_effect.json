@@ -1,0 +1,34 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "immersiveengineering"
+  },
+  "key": "modularis:immersiveengineering/ingot_uranium",
+  "properties": {
+    "sharp": {
+      "damage_command": [
+        {
+          "command": [
+            "execute if predicate modularis:immersiveengineering/uranium_poison_chance run effect give @s minecraft:poison 4 0"
+          ],
+          "onMeleeAttack": true,
+          "runAt": "DEFENDER"
+        }
+      ],
+      "gui_stat": {
+        "ie_uranium_poison": {
+          "value": "15",
+          "min": "15",
+          "max": "15",
+          "header": {
+            "translate": "modularis.material.stat.ie_uranium_poison"
+          },
+          "description": {
+            "translate": "modularis.material.stat.ie_uranium_poison.description"
+          },
+          "group": "miapi:on_hit"
+        }
+      }
+    }
+  }
+}

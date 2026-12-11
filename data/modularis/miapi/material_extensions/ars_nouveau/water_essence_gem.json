@@ -1,0 +1,64 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "ars_nouveau"
+  },
+  "key": "modularis:ars_nouveau/water_essence",
+  "hidden_groups": [
+    "gem_melee",
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "30",
+          "operation": "+"
+        },
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": "1",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.oxygen_bonus",
+          "value": "2",
+          "operation": "+"
+        },
+        {
+          "attribute": "minecraft:generic.water_movement_efficiency",
+          "value": "0.2",
+          "operation": "+"
+        }
+      ],
+      "gui_stat": {
+        "water_essence_swim": {
+          "value": "20",
+          "min": "20",
+          "max": "20",
+          "header": {
+            "translate": "modularis.material.stat.water_essence_swim"
+          },
+          "description": {
+            "translate": "modularis.material.stat.water_essence_swim.description"
+          },
+          "group": "miapi:armor"
+        }
+      }
+    },
+    "gem_melee_handheld": {
+      "attributes": [
+        {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": "10*[module.gem_power]",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ],
+      "fake_enchants": {
+        "minecraft:impaling": "max([old_level],2)"
+      }
+    }
+  }
+}

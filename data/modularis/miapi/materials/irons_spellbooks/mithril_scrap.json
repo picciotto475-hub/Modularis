@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "irons_spellbooks"
+  },
+  "translation": {
+    "translate": "material.modularis.irons_mithril_scrap"
+  },
+  "icon": {
+    "type": "item",
+    "item": "irons_spellbooks:mithril_scrap"
+  },
+  "groups": [
+    "metal"
+  ],
+  "tier": 4,
+  "hardness": 6.5,
+  "density": 2.6,
+  "flexibility": 0.5,
+  "durability": 1150,
+  "armor_durability": 27,
+  "enchantability": 26,
+  "toughness": 0.5,
+  "armor_toughness": 1.5,
+  "mining_speed": 8,
+  "mining_level": "minecraft:incorrect_for_diamond_tool",
+  "items": [
+    {
+      "item": "irons_spellbooks:mithril_scrap",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "irons_spellbooks:mithril_scrap"
+  }
+}

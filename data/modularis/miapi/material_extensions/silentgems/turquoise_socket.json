@@ -1,0 +1,27 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "silentgems"
+  },
+  "key": "modularis:silentgems/turquoise",
+  "hidden_groups": [
+    "gem_armor"
+  ],
+  "properties": {
+    "gem_armor_handheld": {
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.jump_strength",
+          "value": "0.30000000000000004",
+          "operation": "*",
+          "target_operation": "*"
+        },
+        {
+          "attribute": "minecraft:generic.safe_fall_distance",
+          "value": "3",
+          "operation": "+"
+        }
+      ]
+    }
+  }
+}

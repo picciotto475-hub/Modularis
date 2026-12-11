@@ -1,0 +1,37 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "translation": {
+    "translate": "material.modularis.wraithing_flesh"
+  },
+  "icon": {
+    "type": "item",
+    "item": "netherexp:wraithing_flesh"
+  },
+  "groups": [
+    "bone"
+  ],
+  "tier": 2,
+  "hardness": 4,
+  "density": 4,
+  "flexibility": 1,
+  "durability": 170,
+  "armor_durability": 12,
+  "enchantability": 12,
+  "toughness": 1,
+  "armor_toughness": 0,
+  "mining_speed": 4,
+  "mining_level": "minecraft:incorrect_for_gold_tool",
+  "items": [
+    {
+      "item": "netherexp:wraithing_flesh",
+      "value": 1.0
+    }
+  ],
+  "color_palette": {
+    "type": "image_generated_item",
+    "item": "netherexp:wraithing_flesh"
+  }
+}

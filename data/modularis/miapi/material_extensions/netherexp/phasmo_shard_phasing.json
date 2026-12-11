@@ -1,0 +1,19 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "netherexp"
+  },
+  "key": "modularis:netherexp/phasmo_shard",
+  "properties": {
+    "arrow_head": {
+      "attributes": [
+        {
+          "attribute": "miapi:generic.projectile_piercing",
+          "value": "2",
+          "operation": "+",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "load_condition": {
+    "type": "mod_loaded",
+    "mod": "endrem"
+  },
+  "key": "modularis:endrem/nether_eye",
+  "hidden_groups": [
+    "gem_melee"
+  ],
+  "properties": {
+    "gem_melee_handheld": {
+      "fake_enchants": {
+        "minecraft:fire_aspect": "max([old_level],min(2,[module.gem_power]))"
+      }
+    }
+  }
+}
